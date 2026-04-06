@@ -8,6 +8,7 @@ import {
 } from './constants'
 import { useQuestions } from './hooks/useQuestions'
 import type { QuestionItem, StudyMode } from './types'
+import ftesLogo from '../logo.png'
 
 function random50(questions: QuestionItem[]) {
   const shuffled = [...questions].sort(() => Math.random() - 0.5)
@@ -206,10 +207,21 @@ function App() {
       <p className="sub">Tổng số câu hỏi: {questions.length}</p>
 
       <nav className="tabs">
-        <button onClick={() => setMode('flashcard')}>{UI_TEXT.flashcard}</button>
-        <button onClick={() => setMode('quick')}>{UI_TEXT.quickStudy}</button>
-        <button onClick={() => setMode('memory')}>{UI_TEXT.memoryStudy}</button>
-        <button onClick={() => setMode('test')}>{UI_TEXT.test}</button>
+        <div className="tabs-actions">
+          <button onClick={() => setMode('flashcard')}>{UI_TEXT.flashcard}</button>
+          <button onClick={() => setMode('quick')}>{UI_TEXT.quickStudy}</button>
+          <button onClick={() => setMode('memory')}>{UI_TEXT.memoryStudy}</button>
+          <button onClick={() => setMode('test')}>{UI_TEXT.test}</button>
+        </div>
+        <a
+          className="tabs-logo-link"
+          href="https://ftes.vn"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Đi tới FTES.VN"
+        >
+          <img src={ftesLogo} alt="FTES logo" className="tabs-logo" />
+        </a>
       </nav>
 
       {mode === 'flashcard' && current && (

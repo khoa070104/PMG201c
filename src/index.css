@@ -31,8 +31,29 @@ h1 {
 
 .tabs {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tabs-actions {
+  display: flex;
   gap: 8px;
   flex-wrap: wrap;
+}
+
+.tabs-logo-link {
+  display: inline-flex;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 4px 8px;
+  background: #0b1220;
+}
+
+.tabs-logo {
+  width: 84px;
+  height: auto;
+  display: block;
 }
 
 button {
