@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   APP_TITLE,
   PROGRESS_COOKIE_DAYS,
@@ -111,6 +111,24 @@ function App() {
     setTestSubmitted(false)
   }
 
+  const goPrevQuestion = useCallback(() => {
+    if (mode === 'test') {
+      setTestIndex((value) => Math.max(0, value - 1))
+      return
+    }
+    setFlashIndex((value) => Math.max(0, value - 1))
+    setFlipped(false)
+  }, [mode])
+
+  const goNextQuestion = useCallback(() => {
+    if (mode === 'test') {
+      setTestIndex((value) => Math.min(testSet.length - 1, value + 1))
+      return
+    }
+    setFlashIndex((value) => Math.min(questions.length - 1, value + 1))
+    setFlipped(false)
+  }, [mode, questions.length, testSet.length])
+
   useEffect(() => {
     if (!questions.length || restoredRef.current) return
     restoredRef.current = true
@@ -152,6 +170,32 @@ function App() {
     testSubmitted,
   ])
 
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+
+      const target = event.target as HTMLElement | null
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return
+      }
+
+      if (mode === 'test' && !testSet.length) return
+      event.preventDefault()
+
+      if (event.key === 'ArrowLeft') goPrevQuestion()
+      if (event.key === 'ArrowRight') goNextQuestion()
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [goNextQuestion, goPrevQuestion, mode, testSet.length])
+
   if (loading) return <main className="container">{UI_TEXT.loading}</main>
   if (error) return <main className="container">{UI_TEXT.loadError}</main>
   if (questions.length === 0) return <main className="container">{UI_TEXT.noQuestions}</main>
@@ -177,57 +221,49 @@ function App() {
             </div>
             <span className="progress-label">{Math.round(flashProgressPercent)}%</span>
           </div>
-          <div
-            className={`flip-card ${flipped ? 'flipped' : ''}`}
-            onClick={() => setFlipped((v) => !v)}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(event) => {
-              if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault()
-                setFlipped((v) => !v)
-              }
-            }}
-          >
-            <div className="flip-card-inner">
-              <article className="flip-face flip-front">
-                <p>{current.text}</p>
-                <ul>
-                  {current.options.map((opt) => (
-                    <li key={opt.key}>
-                      <b>{opt.key}.</b> {opt.text}
-                    </li>
-                  ))}
-                </ul>
-              </article>
+          <div className="card-nav-shell">
+            <button className="nav-arrow" onClick={goPrevQuestion}>
+              ←
+            </button>
+            <div
+              className={`flip-card ${flipped ? 'flipped' : ''}`}
+              onClick={() => setFlipped((v) => !v)}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                  event.preventDefault()
+                  setFlipped((v) => !v)
+                }
+              }}
+            >
+              <div className="flip-card-inner">
+                <article className="flip-face flip-front">
+                  <p>{current.text}</p>
+                  <ul>
+                    {current.options.map((opt) => (
+                      <li key={opt.key}>
+                        <b>{opt.key}.</b> {opt.text}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
 
-              <article className="flip-face flip-back">
-                <p>{current.text}</p>
-                <p className="answer-text">
-                  Đáp án đúng: <b>{current.answerKey ?? 'N/A'}</b>
-                </p>
-                {current.answerText && <p>{current.answerText}</p>}
-              </article>
+                <article className="flip-face flip-back">
+                  <p>{current.text}</p>
+                  <p className="answer-text">
+                    Đáp án đúng: <b>{current.answerKey ?? 'N/A'}</b>
+                  </p>
+                  {current.answerText && <p>{current.answerText}</p>}
+                </article>
+              </div>
             </div>
+            <button className="nav-arrow" onClick={goNextQuestion}>
+              →
+            </button>
           </div>
           <div className="actions">
             <button onClick={() => setFlipped((v) => !v)}>{flipped ? 'Mặt trước' : 'Lật thẻ'}</button>
-            <button
-              onClick={() => {
-                setFlashIndex((v) => Math.max(0, v - 1))
-                setFlipped(false)
-              }}
-            >
-              Câu trước
-            </button>
-            <button
-              onClick={() => {
-                setFlashIndex((v) => Math.min(questions.length - 1, v + 1))
-                setFlipped(false)
-              }}
-            >
-              Câu sau
-            </button>
           </div>
         </section>
       )}
@@ -243,23 +279,30 @@ function App() {
             </div>
             <span className="progress-label">{Math.round(quickProgressPercent)}%</span>
           </div>
-          <p>{current.text}</p>
-          <ul>
-            {current.options.map((opt) => (
-              <li key={opt.key}>
-                <b>{opt.key}.</b> {opt.text}
-              </li>
-            ))}
-          </ul>
+          <div className="card-nav-shell">
+            <button className="nav-arrow" onClick={goPrevQuestion}>
+              ←
+            </button>
+            <div className="card-nav-content">
+              <p>{current.text}</p>
+              <ul>
+                {current.options.map((opt) => (
+                  <li key={opt.key}>
+                    <b>{opt.key}.</b> {opt.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <button className="nav-arrow" onClick={goNextQuestion}>
+              →
+            </button>
+          </div>
           <div className="actions">
             <button onClick={() => setQuickDone((prev) => ({ ...prev, [current.id]: false }))}>
               Chưa nhớ
             </button>
             <button onClick={() => setQuickDone((prev) => ({ ...prev, [current.id]: true }))}>
               Đã nhớ
-            </button>
-            <button onClick={() => setFlashIndex((v) => Math.min(questions.length - 1, v + 1))}>
-              Câu tiếp
             </button>
           </div>
         </section>
@@ -276,14 +319,24 @@ function App() {
             </div>
             <span className="progress-label">{Math.round(memoryProgressPercent)}%</span>
           </div>
-          <p>{current.text}</p>
-          <ul>
-            {current.options.map((opt) => (
-              <li key={opt.key}>
-                <b>{opt.key}.</b> {opt.text}
-              </li>
-            ))}
-          </ul>
+          <div className="card-nav-shell">
+            <button className="nav-arrow" onClick={goPrevQuestion}>
+              ←
+            </button>
+            <div className="card-nav-content">
+              <p>{current.text}</p>
+              <ul>
+                {current.options.map((opt) => (
+                  <li key={opt.key}>
+                    <b>{opt.key}.</b> {opt.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <button className="nav-arrow" onClick={goNextQuestion}>
+              →
+            </button>
+          </div>
           <div className="actions">
             <button
               onClick={() =>
@@ -304,9 +357,6 @@ function App() {
               }
             >
               Nhớ tốt
-            </button>
-            <button onClick={() => setFlashIndex((v) => Math.min(questions.length - 1, v + 1))}>
-              Câu tiếp
             </button>
           </div>
         </section>
@@ -352,52 +402,56 @@ function App() {
           )}
           {testCurrent && (
             <article className="test-item" key={testCurrent.id}>
-              <h3>
-                Câu {testIndex + 1}. {testCurrent.text}
-              </h3>
-              {testCurrent.options.map((opt) => {
-                const selectedAnswer = testAnswers[testCurrent.id]
-                const selected = selectedAnswer === opt.key
-                const showCorrectWhenWrong = Boolean(
-                  testSubmitted &&
-                    selectedAnswer &&
-                    testCurrent.answerKey &&
-                    selectedAnswer !== testCurrent.answerKey &&
-                    testCurrent.answerKey === opt.key,
-                )
-                const wrong = Boolean(
-                  testSubmitted &&
-                    selected &&
-                    testCurrent.answerKey &&
-                    testCurrent.answerKey !== opt.key,
-                )
-                return (
-                  <label
-                    key={opt.key}
-                    className={`option ${selected ? 'selected' : ''} ${showCorrectWhenWrong ? 'correct-when-wrong' : ''} ${wrong ? 'wrong' : ''}`}
-                  >
-                    <input
-                      type="radio"
-                      name={`q-${testCurrent.id}`}
-                      checked={selected}
-                      disabled={testSubmitted}
-                      onChange={() => setTestAnswers((prev) => ({ ...prev, [testCurrent.id]: opt.key }))}
-                    />
-                    {opt.key}. {opt.text}
-                  </label>
-                )
-              })}
-              {testSubmitted && testCurrent.answerKey && (
-                <p className="sub">
-                  Đáp án đúng: <b>{testCurrent.answerKey}</b>
-                </p>
-              )}
-              <div className="actions">
-                <button onClick={() => setTestIndex((v) => Math.max(0, v - 1))}>Câu trước</button>
-                <button
-                  onClick={() => setTestIndex((v) => Math.min(testSet.length - 1, v + 1))}
-                >
-                  Câu sau
+              <div className="card-nav-shell">
+                <button className="nav-arrow" onClick={goPrevQuestion}>
+                  ←
+                </button>
+                <div className="card-nav-content">
+                  <h3>
+                    Câu {testIndex + 1}. {testCurrent.text}
+                  </h3>
+                  {testCurrent.options.map((opt) => {
+                    const selectedAnswer = testAnswers[testCurrent.id]
+                    const selected = selectedAnswer === opt.key
+                    const showCorrectWhenWrong = Boolean(
+                      testSubmitted &&
+                        selectedAnswer &&
+                        testCurrent.answerKey &&
+                        selectedAnswer !== testCurrent.answerKey &&
+                        testCurrent.answerKey === opt.key,
+                    )
+                    const wrong = Boolean(
+                      testSubmitted &&
+                        selected &&
+                        testCurrent.answerKey &&
+                        testCurrent.answerKey !== opt.key,
+                    )
+                    return (
+                      <label
+                        key={opt.key}
+                        className={`option ${selected ? 'selected' : ''} ${showCorrectWhenWrong ? 'correct-when-wrong' : ''} ${wrong ? 'wrong' : ''}`}
+                      >
+                        <input
+                          type="radio"
+                          name={`q-${testCurrent.id}`}
+                          checked={selected}
+                          disabled={testSubmitted}
+                          onChange={() =>
+                            setTestAnswers((prev) => ({ ...prev, [testCurrent.id]: opt.key }))
+                          }
+                        />
+                        {opt.key}. {opt.text}
+                      </label>
+                    )
+                  })}
+                  {testSubmitted && testCurrent.answerKey && (
+                    <p className="sub">
+                      Đáp án đúng: <b>{testCurrent.answerKey}</b>
+                    </p>
+                  )}
+                </div>
+                <button className="nav-arrow" onClick={goNextQuestion}>
+                  →
                 </button>
               </div>
             </article>

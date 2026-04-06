@@ -67,6 +67,26 @@ ul {
   flex-wrap: wrap;
 }
 
+.card-nav-shell {
+  display: grid;
+  grid-template-columns: 40px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-nav-content {
+  min-width: 0;
+}
+
+.nav-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
 .test-item {
   margin-top: 18px;
   padding-top: 12px;
@@ -108,6 +128,7 @@ ul {
   perspective: 1000px;
   margin-bottom: 12px;
   cursor: pointer;
+  width: 100%;
 }
 
 .flip-card-inner {

@@ -32,10 +32,21 @@ function toQuestion(
 ): QuestionItem | null {
   const text = questionText.trim()
   if (!text || options.length < MIN_OPTIONS_PER_QUESTION) return null
+
+  const cleanedOptions = options.map((option) => {
+    if (!answerKey || option.key === answerKey) return option
+    const trailingAnswerSuffix = new RegExp(`\\s+${answerKey}$`, 'i')
+    return {
+      ...option,
+      // Loại ký tự đáp án bị OCR dính vào cuối option.
+      text: option.text.replace(trailingAnswerSuffix, '').trim(),
+    }
+  })
+
   return {
     id,
     text,
-    options: options.slice(0, MAX_OPTIONS_PER_QUESTION),
+    options: cleanedOptions.slice(0, MAX_OPTIONS_PER_QUESTION),
     answerKey: answerKey || undefined,
     answerText: answerText || undefined,
   }
