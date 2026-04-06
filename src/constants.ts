@@ -1,4 +1,4 @@
-export const APP_TITLE = 'PMG201c FlashCard'
+export const APP_TITLE = 'PMG201c - FTES FlashCard - KhoaNA'
 export const DATA_FILE_PATH = '/PMG201c.txt'
 export const TEST_QUESTION_COUNT = 50
 export const MIN_OPTIONS_PER_QUESTION = 2

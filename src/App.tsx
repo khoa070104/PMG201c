@@ -414,6 +414,19 @@ function App() {
           )}
         </section>
       )}
+
+      <footer className="footer">
+        <p>
+          Mua ngay khóa học PMG201c tại <b>FTES.VN</b>
+        </p>
+        <a
+          href="https://www.facebook.com/ftes.edu"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Fanpage FTES
+        </a>
+      </footer>
     </main>
   )
 }
