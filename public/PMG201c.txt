@@ -1,0 +1,1688 @@
+1. A project is plagued by requested changes to the project charter . Who has the primary responsibility to decide if these changes are necessary?
+A. The project manager
+B. The project team
+C. The sponsor
+D. The stakeholders
+ANSWER: C. The sponsor
+
+2. In Earned Value Management Technique, you can compute the Cost Performance Index (CPI) by apply- ing which of following formula?
+A. CPI = EV / PV
+B. CPI = EV - AC
+C. CPI = EV - PV
+D. CPI = EV / AC
+ANSWER: D. CPI = EV / AC
+
+3. True or False: Project manager should consider using milestones for high level reporting
+A. True
+B. False
+ANSWER: A. True
+
+4. True or False: Project scope statement is better to define inclusions (in-scope items) than identify only exclusions (out of scope items).
+A. False
+B. True
+ANSWER: A. False
+
+5. Which one is NOT the approach to shorten your pro- ject schedule?
+A. Fast Tracking
+B. Crashing
+C. Reducing
+ANSWER: C. Reducing
+
+6. A market demand, a business need, and a legal re- quirement are examples of:
+A. Reasons to hire a project manager
+B. Reasons projects are initiated
+C. Reasons to sponsor a project
+D. Reasons people or businesses become stakehold- ers
+ANSWER: B. Reasons projects are initiated
+
+7. You have finished planning and have begun executing the project when the client asks if you would shorten the project duration so that the project can finish 2 weeks earlier than the original plan. How are the triple constraints affected?
+A. There is no relevant option except the project must be cut down on scope
+B. Scope and cost may both be affected
+C. Neither scope nor cost will be affected in any situa- tion
+D. Cost will reduce as the project duration is shortened and scope is not changed
+ANSWER: B. Scope and cost may both be affected
+
+8. You are assigned as the project manager in the middle of the project. The project is within the baselines, but the customer is not happy with the performance of the project. What is the first thing you should do?
+A. Discuss it with the project team
+B. Recalculate baselines
+C. Renegotiate the contract
+D. Meet with the customer
+ANSWER: D. Meet with the customer
+
+9. In our lessons the acronym RAM stands for:
+A. Responsible Accountable Manageable
+C. Responsibility Assign- ment Matrix
+B. Resource Aligned Management
+D. Responsibility Accountability Matrix
+E. Resource Acquisition Management
+ANSWER: C. Responsibility Assignment Matrix
+
+10. When you report project status you compare actual performance to:
+A. The planned performance or baseline.
+B. The performance of your competitors.
+C. The performance of previous projects.
+D. The performance of other similar projects.
+ANSWER: A. The planned perfor- mance or baseline.
+
+11. Which organization structure can provide the most power for the project manager?
+A. Functional
+B. Weak Matrix
+C. Balanced Matrix
+D. Strongest Matrix E Projectized
+F. Medium Matrix
+ANSWER: F. Medium Matrix
+
+12. Which project management process group generally takes the most project time and resources?
+A. Executing
+B. Initiating
+C. Monitoring and controlling
+D. Closing
+E. Planning
+ANSWER: A. Executing
+
+13. True or False: Each group of persons involved in the project should be assigned, and always needs to know their role and responsibility.
+A. True
+B. False
+
+14. Which one is not the causes of scope creep?
+A. Decreased understanding of what is takes to get it done
+B. Changing stakeholder perspectives
+C. Poorly defined objectives
+D. Inability to say "NO"E. Lack of defined change con- trol process
+ANSWER: D. Inability to say "NO"E. Lack of defined change control process
+
+15. True or False: Project quality focuses on the project management processes used to meet project objec- tives.
+A. False
+B. True
+ANSWER: A. False
+
+16. Lateral communication is NOT communication to/from:
+A. Your customers.
+B. Your friends.
+C. Your subordinates.
+D. Your peers.
+ANSWER: C. Your subordinates.
+
+17. True or False: In the context of a project, change is always a bad thing.
+A. False
+B. True
+ANSWER: A. False
+
+18. Project scope differs from product scope in that:
+A. Project scope completion is measured against the features, functions, and product requirements.
+B. Project scope is the work that needs to be accom-
+C. Product scope completion is measured against the project management plan including all subsidiary plans.
+ANSWER: B. Project scope is the work that needs to be ac- complished to deliver a product, service, or result. plished to deliver a product, service, or result.
+
+19. Your project has a team of which consists of yourself, a tester , five developers and a communicator . How many communication channels on your team?
+A. 28
+B. 36
+C. 9
+D. 8
+ANSWER: A. 28
+
+20. True or False: The Cost Baseline is equal to the total of Activity Cost Estimates plus contingency reserves
+A. True
+B. False
+ANSWER: B. False
+
+21. True or False: The danger of estimating using the same parametric model is the no longer applicable of historical data
+A. True
+B. False
+ANSWER: B. False
+
+22. All of the following are inputs to estimating activity duration except:
+A. Enterprise Environmental Factor & Organizational Process Assets
+B. Risk Register & Scope Statement
+C. Project Documents Updates & Requirements Spec- ifications
+D. Resource Calendars & Resource Breakdown Struc- ture
+ANSWER: C. Project Documents Up- dates & Requirements Specifications
+
+23. What are the 5 approaches to conflict discussed in the Project Human Resources Management Lesson?
+A. Confronting, Compromising, Smoothing, Uninter- ested, Challenging.
+B. Communicating, Compromising, Smoothing, Forc- ing, Avoiding.
+C. Confronting, Challenging, Smoothing, Forcing, Avoiding.
+D. Confronting, Compromising, Smoothing, Forcing, Avoiding.
+ANSWER: D. Confronting, Compro- mising, Smoothing, Forc- ing, Avoiding.
+
+24. As you plan your project, you do so thinking that all team members will be assigned to your project for at least 50% of their available time. This is an example of:
+A. Wishful thinking.
+B. A project demand.
+C. An assumption.
+D. Poor planning.
+ANSWER: C. An assumption.
+
+25. Which of the following is the most correct statement regarding management and contingency reserves?
+A. Both of them are included into the cost budget of the project.
+B. Both of them are not included into the cost budget of the project.
+C. Management reserve is included into the cost bud- get but contingency reserve is not.
+D. Contingency reserve is included into the cost bud- get but management reserve is not.
+ANSWER: C. Management reserve is included into the cost budget but contingency reserve is not.
+
+26. A. Develop Project Charter All the following occur during the planning process group EXCEPT:
+A. Develop Project Charter
+B. Create WBS
+C. Estimate Costs
+D. Sequence Activities
+
+27. True or False: Influence means you have the right to apply resources, make decisions and give approvals.
+A. True
+B. False
+ANSWER: B. False
+
+28. Which item would most likely NOT be part of a basic communication plan:
+A. What they need to know.
+B. The best medium for the communication.
+C. The amount of their annual bonus.
+D. With whom to communicate.
+ANSWER: C. The amount of their an- nual bonus.
+
+29. To calculate late start (LS) of an activity, you will
+A. Take its late finish minus its estimated duration.
+B. Take its early finish minus its estimated duration.
+C. Take its early start plus its estimated duration.
+D. Take its early start
+ANSWER: A. Take its late finish minus its estimated duration.
+
+30. Which of the components below do you think NOT belong in the cost management plan?
+A. Units of measure
+B. Earned value rules
+C. Control thresholds
+D. RACI matrix
+ANSWER: D. RACI matrix
+
+31. A. True True or False: Conflict management is the process by which the project manager uses appropriate manage- rial techniques to deal with the inevitable disagree- ments that develop among those working toward pro- ject accomplishment.
+A. True
+B. False
+
+32. You are scheduling an activity which involves a gov- ernment agency. What type of dependency are you working on?
+A. Discretionary
+B. Internal
+C. Mandatory
+D. External
+ANSWER: D. External
+
+33. True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.
+A. True
+B. False
+ANSWER: A. True
+
+34. A project manager can defend against scope creep with a good ___________!
+A. Risk management plan
+B. Change control process
+C. Project management plan
+D. Procurement process
+ANSWER: B. Change control process
+
+35. Your stakeholder register is your primary output and should at least contain:
+A. Assessment informa- tion, identification infor- mation, and stakeholder classification
+B. Assessment information, identification informa- tion, and risk classification
+C. Job descriptions, identification information, and stakeholder classification
+D. Assessment information, scope information, and stakeholder classification
+
+36. Once you and your team identify and assess risks and develop responses you:
+A. Have completed your risk management responsi- bilities.
+B. Pay close attention to the risks identified and do not look for new risks.
+C. Only update your risk register when you are prepar- ing to share it with your stakeholders.
+D. Continue to identify and monitor risks for the re- mainder of the project.
+ANSWER: D. Continue to identify and monitor risks for the re- mainder of the project.
+
+37. If "review online modules" needs to begin before "de- velop online modules" can finish, that is called a
+A. Finish to start relationship.
+B. Start to finish relationship.
+C. Finish to finish relationship.
+D. Start to start relationship.
+ANSWER: A. Finish to start relation- ship.
+
+38. True or False: The Project Sponsor is responsible for stakeholder expectations management.
+A. False
+B. True
+ANSWER: B. True
+
+39. to manage a project effectively, work should be bro- ken down into small pieces. Which of the following does not describe how far to decompose the work?
+C. Until it can be done by one person A, Until it has a meaningful conclusion
+B. Until it cannot be logically subdivided further
+D. Until it can be realistically estimated
+ANSWER: C. Until it can be done by one person
+
+40. What description defines Bottoms Up Estimating?
+A. A technique that uses a mathematical model to estimate costs.
+B. A technique that analyzes activities on past projects and using them as a basis for estimating costs.
+C. A technique that involves estimating the cost of individual work packages or individual schedule activ- ities with the lowest level of detail.
+ANSWER: C. A technique that in- volves estimating the cost of individual work pack- ages or individual sched- ule activities with the low- est level of detail.
+
+41. Which of the following action should not include in the Scope Management Plan?
+A. Enable the creation and maintenance of the project work breakdown structure (WBS).
+B. Define how format verification and acceptance of the completed project deliverables will be accom- plished.
+C. Control how requests for changes to the project scope will be processed.
+D. Prepare a project scope statement based upon the project charter .
+E. Define how to identify and manage triple con- straints.
+ANSWER: A. Enable the creation and maintenance of the project work breakdown structure (WBS).
+
+42. The definition of a stakeholder includes:
+A. People and organizations that are not impacted by your project.
+B. Organizations impacted by your project but not
+C. The people or organi- zations that are positively or negatively impacted by your project. people, they are all part of the impacted organiza- tions.
+D. People who are impacted by your project, but not organizations impacted by your project.
+ANSWER: C. The people or organizations that are positively or negatively impacted by your project.
+
+43. The purpose of project risk management is to:
+A. Minimize the likelihood or the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.
+B. Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.
+C. Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events.
+D. Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events.
+ANSWER: B. Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.
+
+44. Which element should NOT be included in risk man- agement plan?
+A. Budgeting
+B. Timing
+C. Roles and Responsibilities
+D. Risk Register
+ANSWER: C. Roles and Responsibili- ties
+
+45. An estimate created by looking at a similar project or activity and then adding or subtracting to or from the estimate based on the differences between the two is called:
+B. Analogous estimating
+A. Bottoms up estimating
+C. Parametric estimating
+D. Exact estimating
+ANSWER: B. Analogous estimating
+
+46. As discussed in the Project Management course, The PMBOK® Guide describes 10 Project Management Knowledge Areas. Identify 3 out of the 10:
+A. Stakeholder , Communication, Human Resource
+B. Stakeholder , Vendor , Customer
+C. Risk, Human Resource, Vendor
+D. Procurement, Communication, Customer
+ANSWER: A. Stakeholder, Communi- cation, Human Resource
+
+47. You just came from a meeting with one of your project stakeholders, he knew well about your project and also its potential impacts, and actively engaged in ensuring that the project is a success. How would you classify him?
+A. Supportive
+B. Neutral
+C. Unaware
+D. Leading
+ANSWER: B. Neutral
+
+48. The best time to assign a project manager to a project is during:
+A. Initiating
+B. Planning
+C. Executing
+D. Integration
+E. Project selection
+ANSWER: A. Initiating
+
+49. True or False: Your role as the project manager during quality assurance is to implement the quality man-
+B. True agement plan using the appropriate tools and tech- niques, in order to ensure that work is being per- formed according to required quality standards.
+A. False
+ANSWER: B. True
+
+50. Which one is correct view of conflict?
+A. Caused by troublemakers
+B. Always bad
+C. Natural result of change
+D. Must be suppressed
+ANSWER: C. Natural result of change
+
+51. Which of the following is NOT likely to be documented in a communications management plan?
+A. Person responsible for tracking risk events
+B. Time frame and frequency of communication
+C. How information will be communicated
+D. What information will be communicated
+ANSWER: A. Person responsible for tracking risk events
+
+52. As part of planning you have created a scope baseline, a budget baseline, and a schedule baseline. Should those baselines ever be allowed to change?
+A. No, a baseline is a baseline.
+B. Yes, it the schedule slips it is OK to update the baseline.
+C. Yes, if the project manager approves baseline changes.
+D. Yes, if the baseline is completely unachievable and the project sponsor approves it.
+ANSWER: D. Yes, if the baseline is completely unachiev- able and the project spon- sor approves it.
+
+53. Your stakeholder register should not contain:
+A. Identification information
+B. Assessment information
+D. Scope information
+C. Stakeholder classification
+ANSWER: D. Scope information
+
+54. When you have good historical information which can be used in a reliable formula or model, you will prob- ably use:
+A. Parametric estimating
+B. Exact estimating
+C. Analogous estimating
+D. Bottoms up estimating
+ANSWER: A. Parametric estimating
+
+55. (Choose 1 answer) You have a project to build a new fence. The fence will form a square. Cach side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other . Today is the end of day 3. Using the following project status chart to calculate project current PV:
+A. PV = $3.000
+B. PV = $2.200
+C. PV = $2,650
+D. PV = $3.100
+E. PV = $2,500
+F. PV = $3,250
+ANSWER: A. PV = $3.000
+
+56. Should the Project Scope Statement document in- clude?
+A. Acceptance criteria
+B. Milestones
+C. WBS (Work Breakdown Structure)
+D. WBS Dictionary
+ANSWER: A. Acceptance criteria
+
+57. B. False True or False: Using top-down estimating techniques when the detail is available and the accuracy is need- ed.
+A. True
+B. False
+
+58. Which one is not the five engagement levels of stake- holders?
+A. Unaware
+B. Resistant
+C. Neutral
+D. Supportive
+E. Leading
+F. Monitoring
+ANSWER: F. Monitoring
+
+59. True or False: Project Human Resource Management includes the processes that define the tasks and as- sign them to suitable resources, and motivate project team to complete the tasks.
+A. False
+B. True
+ANSWER: B. True
+
+60. All of the following is responsible for documenting lessons learned, except:
+A. Project manager
+B. Project team
+C. Key stakeholders
+D. Key competitors
+ANSWER: D. Key competitors
+
+61. When you schedule work in a specific order because it cannot be completed any other way, what is the type of dependency used?
+A. Discretionary
+C. Mandatory
+B. Internal
+D. External
+ANSWER: C. Mandatory
+
+62. True or False: Performance reporting aims to inform stakeholders how resources are being used to achieve the project's objectives.
+A. True
+B. False
+ANSWER: A. True
+
+63. True or False: The primary goal of project risk manage- ment is to maximize the likelihood and impact of neg- ative events or threats and to minimize the likelihood and impact of positive events or opportunities.
+A. False
+B. True
+ANSWER: A. False
+
+64. The network diagram is the best tool for demonstrat- ing:
+A. Schedule performance over time
+B. Schedule variances
+C. Resource requirements
+D. The sequence of project activities
+ANSWER: D. The sequence of project activities
+
+65. Which statement is not correct?
+A. Project scope is the work that needs to be accom- plished to deliver a product, service, or result.
+B. Product scope completion is measured against the product requirement.
+C. Project scope completion is measured against the project management plan and specially the pro- ject scope statement, the work breakdown structure (WBS), and the WBS dictionary.
+D. Product scope is the work that needs to be ac- complished to complete a project
+ANSWER: D. Product scope is the work that needs to be accom- plished to complete a project
+
+66. As you plan your project, the sponsor informed you that all team members will be assigned to your project for at most 50% of their available time. This is an example of:
+A. Poor planning.
+B. Wishful thinking
+C. A project demand.
+D. A constraint.
+ANSWER: D. A constraint.
+
+67. True or False: Project Cost Management processes aim to help the project can be completed within the approved budget.
+A. True
+B. False
+ANSWER: A. True
+
+68. Which of the following is NOT the disadvantages of top-down estimating?
+A. Costly to create
+B. Less accurate
+C. Requires considerable experience to do well
+D. Does not take into account the differences between projects
+ANSWER: A. Costly to create
+
+69. Which one of these is not the approaches to conflict discussed in the Project Human Resources Manage- ment Lesson?
+A. Confronting
+B. Compromising
+C. Smoothing
+D. Forcing
+F. Uninteresting
+E. Avoiding
+ANSWER: F. Uninteresting
+
+70. True or False: The Backward Pass is used through the activities to determine the critical path & available float of the project.
+A. True
+B. False
+ANSWER: A. True
+
+71. True or False: Performing quality control within the context of a project involves taking actions to elimi- nate causes of unsatisfactory project performance.
+A. False
+B. True
+ANSWER: B. True
+
+72. True or False: Risk management is one-time process. You need to plan for all possible risks at the project beginning and then follow defined actions to control those risks until they are closed or cancelled.
+A. False
+B. True
+ANSWER: A. False
+
+73. Your Schedule Performance Index (SPI) is greater than 1 means you are:
+A. on schedule.
+B. behind schedule.
+C. ahead of schedule.
+ANSWER: C. ahead of schedule.
+
+74. True or False: If "develop online modules" needs to begin before "review online modules" can begin, that is called a start to start relationship.
+A. True
+B. False
+ANSWER: A. True
+
+75. Which process group focuses on completing the re- quirements of the project?
+A. Initiating
+B. Planning
+C. Executing
+D. Monitoring and controlling
+E. Closing
+ANSWER: C. Executing
+
+76. True or False: The worst organization to use to run a project will always be the functional organization.
+A. True
+B. False
+ANSWER: B. False
+
+77. Which of the following best describes the project man- ager's role as an integrator?
+A. Help team members become familiar with the pro- ject
+B. Put all the pieces of a project into a cohesive whole
+C. Put all the pieces of a project into a program
+D. Get all team members together into a cohesive whole
+ANSWER: B. Put all the pieces of a project into a cohesive whole
+
+78. True or False: If you want to identify who your stake- holders are, asking who will not be impacted by the product or service being created can be helpful.
+A. False
+B. True
+ANSWER: A. False
+
+79. When you and your team know that a positive risk has a high likelihood of occurring and it will be very beneficial if it does:
+A. You should not document the risk as it will not
+B. You should develop a contingency plan and ask your management for contingency reserve. impact badly to your project.
+C. You should transfer the risk to the vendor owned by your friend so he/she can earn the benefit.
+D. You should develop the mitigation plan to reduce the probability of the risk happen.
+ANSWER: B. You should develop a contingency plan and ask your management for contingency reserve.
+
+80. When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those consulted persons are:
+A. Providing subject matter expertise
+B. Making the final decision
+C. Being kept updated about project progress.
+D. Completing the work
+ANSWER: A. Providing subject mat- ter expertise
+
+81. True or False: The S-Curve depicts the relationship between the cost baseline budget and the schedule because it shows the planned cost baseline budget across the planned project timeline.
+A. True
+B. False
+ANSWER: A. True
+
+82. To calculate late finish (LF) of an activity which has only one successor , you will
+A. Take the late start of its immediate successor .
+B. Take the early start of its immediate successor .
+C. Take the late finish of its immediate successor .
+D. Take the early finish of its immediate successor .
+ANSWER: A. Take the late start of its immediate successor.
+
+83. Diese estimating techniques serve different purpose, which of the following statements are correct (choose 2)
+A. When activity duration or resource quantities are uncertain, use top-down estimating techniques.
+B. When detail is available and accuracy is needed, use bottom-up estimating techniques.
+C. When activity duration or resource quantities are uncertain, use bottom-up estimating techniques.
+D. When detail is available and accuracy is needed, use top-down estimating techniques. estimating techniques.
+ANSWER: B. When detail is available and accuracy is needed, use bottom-up estimating techniques
+
+84. Which of the following is true about the development of a project charter?
+A. The sponsor creates the project charter , and the project manager approves it
+B. The project team creates the project charter , and the PMO (Project Management Office) approves it
+C. The executive manager creates the project charter , and the functional manager approves it
+D. The project manager creates the project charter , and the sponsor approves it
+ANSWER: D. The project manager creates the project charter, and the sponsor approves it
+
+85. True or False: Effective project communication man- agement creates a bridge between stakeholders based on a shared understanding of the project and the ongoing sharing of information needed for its success.
+A. True
+B. False
+ANSWER: A. True
+
+86. Considering a situation in which you need to share an important announcement with your project team. Se- lect the best communication option for the scenario:
+A. Send them an instant message with the high-level
+B. Invite them to a quick meeting to share the an- nouncement and then fol- low-up. details of the announcement.
+C. Send a detailed email with tracking tumed on so that you know who opened the email and who did not.
+D. Create a poster which describes the announcement and hang a copy or two in the areas most frequented by your team members.
+ANSWER: B. Invite them to a quick meeting to share the an- nouncement and then follow-up.
+
+87. Which one of these most correctly defines manage- ment reserve?
+A. Per our lesson, management reserve and contin- gency are exactly the same.
+B. Management reserve is not tied to specific work packages it is for the entire project.
+C. Management reserve is tied to specific work pack- ages.
+D. Management reserve is tied to a specific milestone or event.
+ANSWER: B. Management reserve is not tied to specific work packages it is for the entire project.
+
+88. The WBs is used to derve all but one of the following:
+A. The project schedule baseline
+B. The business need for the project
+C. The project cost performance baseline
+D. The activity list
+ANSWER: B. The business need for the project
+
+89. Operational work is different from project work in that operational work is:
+A. Unique
+B. Temporary
+C. Ongoing and repetitive
+D. A part of every project activity
+ANSWER: C. Ongoing and repetitive
+
+90. True or False: Authority means you have the right to apply resources, make decisions and give approvals.
+A. False
+B. True
+ANSWER: B. True
+
+91. You have finished planning and have begun executing the project when the client asks if you would add some important features to the product of the project. How are the triple constraints affected?
+A. Time and cost may both be affected
+B. Scope and quality would be affected but not cost
+C. Cost must remain constant because resources are limited
+D. Adding features will require additional cost but not time
+ANSWER: A. Time and cost may both be affected
+
+92. Intano Vale nen Tes Bue o sA Come ton Estimate Al Completon (AC) by apling
+A. EAC = BAC + CPI
+B. EAC = BAC / CPI
+C. EAC = BAC - SPI
+D. EAC = BAC + CPI
+ANSWER: B. EAC = BAC / CPI
+
+93. Downward communication is communication to/from:
+A. Your senior management.
+B. Your social groups.
+C. Your direct reports.
+D. Your peers.
+ANSWER: C. Your direct reports.
+
+94. True or False: The critical path is the shortest path through the network and represents the work that can be delayed without delaying the end of the project.
+A. False
+B. True
+ANSWER: A. False
+
+95. A project manager has little project experience, but she has been assigned as the project manager of a new project. Because she will be working in a matrix organization to complete her project, she can expect communications to be
+A. Open and accurate
+B. Simple
+C. Complex
+D. Hard to automate
+ANSWER: C. Complex
+
+96. Being prepared to do a complete job of developing and finalizing the scope baseline requires that you have done a thorough and timely job of identifying and analyzing stakeholders, and of collecting require- ments. The development of the scope baseline can best be described as involving:
+A. The business analyst
+B. The project team
+C. All the stakeholders
+D. The functional managers
+ANSWER: B. The project team
+
+97. You are beginning to staff your project. Which of the following will NOT be used in developing and/or com- municating roles and responsibilities?
+A. Organization chart
+B. WBS
+D. Run chart
+C. Responsibility Assignment Matrix
+ANSWER: D. Run chart
+
+98. You are building an apartment complex with four , 10,000 square foot buildings based on the same draw- ings you used in another city two years ago. What is the danger of estimating using the same parametric model of $50 per square foot?
+A. It will take much more time than a bottoms up estimating.
+B. It's not very easy to scale.
+C. Historical cost relationships may no longer be ap- plicable.
+D. The technical design is unstable.
+ANSWER: C. Historical cost relation- ships may no longer be applicable.
+
+99. The 8-80 rule refers to:
+A. Work packages should NOT be between 8 and 80 hours of effort.
+C. Work packages should be between 8 and 80 hours of effort.
+B. Work packages over 80 hours should be split be- tween multiple resources.
+D. Never allow your team to work more than 8 hours per day or 80 hours during a 10-day work period.
+ANSWER: C. Work packages should be between 8 and 80 hours of effort.
+
+100. Which one of these is correct view of conflict?
+A. Can (and should) be managed
+B. Cause by troublemakers
+C. Should be avoided
+D. Always bad
+ANSWER: A. Can (and should) be managed
+
+101. If "develop online modules" needs to finish before "review online modules" can finish, that is called a:
+A. Finish to finish relationship.
+B. Finish to start relationship.
+C. Start to start relationship
+D. Start to finish relationship
+ANSWER: A. Finish to finish relation- ship.
+
+102. The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?
+A. Top-down estimating
+B. Three-point estimating
+C. Parametric estimating
+D. Bottom-up estimating
+ANSWER: B. Three-point estimating
+
+103. Which of the following is NOT the output of Plan Scope Management process? (Choose 2 answers) .
+A. Scope Management Plan
+C. Quality Management Plan
+D. Time Management Plan
+B. Requirement Management Plan
+ANSWER: C. Quality Management Plan
+
+104. True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed by the project team.
+A. False
+B. True
+ANSWER: A. False
+
+105. To ensure control over the incidence and frequency of change, the project manager establishes a:
+A. Work breakdown structure
+B. Responsibility assignment matrix
+C. Work procedure schedule
+D. Change control process
+ANSWER: D. Change control process
+
+106. True or False: You should compare your project perfor- mance against the performance measurement base- line to look for potential changes in the project
+A. False
+B. True
+ANSWER: A. False
+
+107. True or False: Project quality focuses on the goods and services
+A. False
+B. True
+ANSWER: A. False
+
+108. True or False: The Crashing is the approach to re-plan the work and try to perform more overlapping se- quential activities to be in parallel.
+A. False
+B. True
+ANSWER: B. True
+
+109. True or False: The Process Improvement Plan is a com- ponent of the project management plan that details how project management and development process- es are to be analyzed in order to identify how to in- crease their value
+A. True
+B. False
+ANSWER: A. True
+
+110. True or False: In a projectized organization, team members are never assigned to the project full time.
+A. False
+B. True
+ANSWER: A. False
+
+111. Which one of these is an example of role conflict:
+A. When a team member does not know how to do his or her job.
+B. When a team member does not know why he or she should do something.
+C. When two team members are trying to complete the same task.
+D. When a team member is late completing a task.
+ANSWER: C. When two team mem- bers are trying to com- plete the same task.
+
+112. B. False True or False: The term resources only refers to peo- ple, it does not include money or materials or equip- ment.
+A. True
+B. False
+
+113. To calculate early start (ES) of an activity which has more than one immediate predecessors, you will
+A. Take the latest late finish of its immediate predeces- sors.
+B. Take the latest late start of its immediate predeces- sors. C Take the latest early finish of its immediate prede- cessors.
+D. Take the latest early start of its immediate prede- cessors C Take the latest early fin- ish of its immediate pre- decessors.
+
+114. When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those who are responsible are:
+A. Supervising the work
+B. Not completing the work
+C. Completing the work
+D. Providing subject matter expertise
+ANSWER: C. Completing the work
+
+115. Which one is not mentioned explicitly in the three components of the triple constraints:
+A. Quality B Time
+C. Scope
+D. Cost
+ANSWER: A. Quality
+
+116. True or False : Quality management is the job done by project manager het herself to determine quality poli- cies, objectives and responsibilities so that the project will satisfy the needs for which it was undertaken.
+A. False
+B. True
+ANSWER: A. False
+
+117. Which one of these is not the major source of conflict that a project manager may influence? A Project priorities B Project management
+C. Project resources
+D. Project team A Project priorities
+
+118. True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.
+B. True
+A. False
+ANSWER: B. True
+
+119. The purpose of project risk management is to:
+A. Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events.
+B. Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.
+C. Minimize the likelihood or the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.
+D. Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events.
+ANSWER: B. Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.
+
+120. Downward communication is communication to/form:
+A. Your peers
+B. Your social groups
+C. Your senior management
+D. Your direct reports
+ANSWER: C. Your senior manage- ment
+
+121. True or False: Using bottom-up estimating techniques when the detail is available and the accuracy is need- ed
+B. False
+A. True
+ANSWER: B. False
+
+122. A cost can be either direct or indirect. Which of the following statements are correct (choose 2 answers)
+A. Indirect costs :These costs are directly attributable to the work on the project. Examples are team wages. team travel and recognition expenses, and costs of material used on the project
+B. Indirect costs :These costs are overhead items or costs incurred for the benefit of more than one project Examples include taxes, fringe benefits, and janitorial services
+C. Direct costs: These costs are overhead items or costs incurred for the ben- efit of more than one pro- ject Examples include tax- es, fringe benefits, and janitorial services
+D. Direct costs: These costs are directly attributable to the work on the project. Examples are team wages. team travel and recognition expenses, and costs of material used on
+ANSWER: B. Indirect costs :These costs are overhead items or costs incurred for the benefit of more than one project Examples include taxes, fringe benefits, and janitorial services
+
+123. Which of the following is NOT the advantages of top-down estimating?
+A. Quick
+B. Less costly to create
+C. Activities do not need to be identified
+D. More accurate
+ANSWER: D. More accurate
+
+124. A company is making an effort to improve its project performance and create historical records of past pro- jects. What is the best way to accomplish this?
+A. Create lessons learned
+B. Create progress reports
+C. Create status reports D Create project management plan
+
+125. Identify the five engagement levels of stakeholders: A Unaware. ware resistant strong willed supportive, leading
+B. Unaware, resistant, neutral ,supportive leading C Unaware, resistant strong-willed supportive, spon- sor
+D. Unaware resistant, neutral supportive, oblivious
+ANSWER: B. Unaware, resistant, neutral ,supportive lead- ing
+
+126. True or False: The Project Budget is equal to only the Cost Baseline budget
+A. True
+B. False
+ANSWER: B. False
+
+127. Which of the following is NOT true regarding mile- stones?
+A. They are some points in time which have no dura- tion
+B. They are completely defined in the project charter
+C. Identify major events of the project deliverables
+D. They are supported by activities on detail schedules
+ANSWER: A. They are some points in time which have no dura- tion
+
+128. The network diagram can be used to:
+A. Control the cost performance of the project
+B. Show project schedule performance over time
+C. Identify project resource requirements
+D. Help to identify riskier activities
+E. Help to justify project quality metrics
+ANSWER: D. Help to identify riskier activities
+
+129. If the response you choose is to accept a risk this means that A .You change your plans so that you eliminate the risk.
+B. You actively do not consider the risk but establish contingency plan
+C. You change your plan so that another party will be responsible for the risk
+D. You create your plan to reduce the probability and/or the impact of the risk A .You change your plans so that you eliminate the risk.
+
+130. All of the following are inputs to estimating activity durations except:
+A. Project Documents Updates & Requirements Spec- ifications
+B. Resource Calendars & Resource Breakdown Struc- ture
+C. Risk Register & Scope Statement D Enterprise Environmental Factors & Organizational Process Assets
+ANSWER: A. Project Documents Up- dates & Requirements Specifications
+
+131. True or False : Performing quality control within the context of a project involves taking actions to elimi- nate causes of unsatisfactory project performance.
+A. False
+B. True
+ANSWER: B. True
+
+132. Which project management process group generally takes the most project time and resources?
+A. Monitoring and controlling
+B. Initiating
+C. Executing
+D. Closing E Planning
+ANSWER: C. Executing
+
+133. A project manager is trying to complete a software de- velopment project, but cannot get enough attention for the project. Resources are focused on completing process-related work, and the project manager has little authority to assign resources. What form of or- ganization must the project manager be working in?
+A. Functional
+B. Matrix
+C. Projectized
+D. Coordinator
+ANSWER: A. Functional
+
+134. A project manager's primary responsibility is to deliv- er the product of the project within project constraints Actions taken and changes made to the benefit of one constraint could negatively affect another . Which of the following best describes the major constraints on a project?
+A. Scope, number of resources, and cost
+B. Scope, cost, and schedule
+C. Scope, schedule, cost, quality, risk, resources, and customer satisfaction
+D. Schedule, cost, and number of changes
+ANSWER: C. Scope, schedule, cost, quality, risk, resources, and customer satisfaction
+
+135. Which of the following best describes a project man- agement plan?
+A. A printout from project management software
+B. A bar chart
+C. Scope, risk, resource, and other management plan
+D. A project schedule
+ANSWER: C. Scope, risk, resource, and other management plan
+
+136. True or False: The Project Charter is a document is- sued by the project initiator or sponsor that formally authorizes the existence of a project. It provides the project manager with the authority to apply organiza- tiona resources to project activities.
+A. False
+B. True
+ANSWER: B. True
+
+137. Scope creep results in all of the followings, except
+A. Completion delays
+B. Escalation of costs
+C. Increases in project complexity
+D. Decreases in project complexity
+ANSWER: D. Decreases in project complexity
+
+138. True or False: In the context of a project, change is always a bad thing
+A. True
+B. False
+ANSWER: B. False
+
+139. During executing, the project manager determines that a change is needed to material purchased for the project. The project manager calls a meeting of the team to plan how to make the changes. This is an example of
+A. Management by objectives
+B. Lack of a change management plan
+C. Good team relations
+D. Lack of a clear work breakdown structure
+ANSWER: B. Lack of a change man- agement plan
+
+140. Company procedures require the creation of a lessons learned register . Which of the following is the best use of lessons learned?
+A. Historical records for fu- ture projects
+B. Planning record for the current project
+C. Informing the team about what the project manag- er has done
+D. Informing the team about the project management plan
+
+141. A new project manager has asked you for advice on creating a work breakdown structure. After you ex- plain the process to her , she asks you what software she should use to create the WBS and what she should do with it when it is completed. You might respond that the picture is not the most valuable result of creating a WBS. The most valuable result of a WBS is:
+A. A Gant chart
+B. Team buy-in
+C. Activities
+D. A list of risks
+ANSWER: B. Team buy-in
+
+142. A project manager may use___to make sure the team members clearly know what is included in each of their work packages.
+A. The project scope statement
+B. The product scope
+C. The WBS dictionary
+D. The WBS
+ANSWER: C. The WBS dictionary
+
+143. All of the following are inputs to estimating activity durations except:
+A. Organizational process assets
+B. Activity list and activity attributes
+C. Requirements specifications
+D. Resource calendars and scope statement
+ANSWER: C. Requirements specifi- cations
+
+144. Your team member informs you that the test system must be refreshed with your test data before testing begin. This dependency is:
+A. Discretionary
+B. Internal
+C. Mandatory
+D. External
+ANSWER: C. Mandatory
+
+145. True or False: If "review online modules" needs to begin before "develop online modules" can finish, that is called a start to finish relationship
+A. True
+B. False
+ANSWER: B. False
+
+146. To calculate late finish (LF) of an activity which has more than one successor , you will
+A. Take the earliest late start of its immediate succes- sors.
+B. Take the earliest early start of its immediate succes- sors.
+C. Take the earliest late finish of its immediate succes- sors.
+D. Take the earliest early finish of its immediate suc- cessors
+ANSWER: A. Take the earliest late start of its immediate suc- cessors.
+
+147. True or False: The critical path is made up by all zero float activities (activities have floats equal to zero) in the project network diagram.
+A. False
+B. True
+ANSWER: B. True
+
+148. True or False: The Fast Tracking is the approach to add more resources (labor , overtime, etc.) into the
+B. False activities to reduce their durations.
+A. True
+ANSWER: B. False
+
+149. Which of the following is NOT the disadvantages of top-down estimating?
+A. Slow
+B. Less accurate
+C. Requires considerable experience to do well
+D. Does not take into account the differences between projects
+ANSWER: B. Less accurate
+
+150. A team member tells you that her work is too creative to provide you with a fixed single estimate for the ac- tivity. You both decide to use the average labor hours (from past, similar projects) to develop a prototype. This is an example of which of the following?
+A. Parametric estimating
+B. Three-point estimating
+C. Analogous estimating
+D. One-point estimating
+ANSWER: A. Parametric estimating
+
+151. True or False: Eamed value integrates schedule, bud- get and quality and uses monetary values to assess project status.
+A. False
+B. True
+ANSWER: A. False
+
+152. The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:
+A. Customer satisfaction
+B. Prevention over inspection D
+C. One-time improvement
+D. Management responsibility
+
+153. True or False: Product quality focuses on the project management processes used to meet project objec- tives.
+A. False
+B. True
+ANSWER: A. False
+
+154. The Process Improvement Plan is:
+A. The number one component of the project manage- ment plan.
+B. A subsidiary, or component of the project manage- ment plan.
+ANSWER: B. A subsidiary, or compo- nent of the project man- agement plan.
+
+155. True or False: Performing quality assurance within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet pro- ject objectives and product requirements.
+A. False
+B. True
+ANSWER: B. True
+
+156. True or False: Your role as the project manager during quality control is to work with a representative of qual- ity control department who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your customer .
+A. False
+B. True
+ANSWER: A. False
+
+157. A. Inevitable Which one of these is the correct view of conflict?
+A. Inevitable
+B. Always bad
+C. Should be avoided
+D. Must be suppressed
+
+158. When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those informed persons are:
+A. Providing subject matter expertise
+B. Making the final decision
+C. Being kept updated about project progress.
+D. Completing the work
+ANSWER: C. Being kept updated about project progress.
+
+159. Which one is the correct matching of communication methods and the explanations? Communication methods: (1) Interactive (2) Push (3) Pull Explanations: (a) Between two or more parties and multidirection- al; the most efficient way to ensure common under- standing. (b) Sent to recipients; does not ensure it was actually received and understood. (c) Recipients must access the information; works for large amounts of information or large audiences, each recipient accesses at their own discretion.
+A. (1)&(a), (2)&(b), (3)&(c)
+B. (1)&(a), (2)&(c), (3)&(b)
+C. (1)&(b), (2)&(c), (3)&(a)
+D. (1)&(b), (2)&(a), (3)&(c)
+E. (1)&(c), (2)&(a), (3)&(b)
+F. (1)&(c), (2)&(b), (3)&(a)
+ANSWER: A. (1)&(a), (2)&(b), (3)&(c)
+
+160. True or False: A positive risk is a threat; a negative risk is an opportunity.
+A. False
+B. True
+ANSWER: A. False
+
+161. During a risk brainstorming session, a team member identifies a risk. This particular nsk does not seem to belong to any of the categories in you Risk Breakdown Structure (RBS). How should you respond?
+A. Chastise him for making up risks which cannot exist because there is not a category for such risks.
+B. Ignore him and move on to another risk identified by a different team member .
+C. Thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.
+D. Record the list in the risk register , discuss potential responses and make a note to update the RBS.
+ANSWER: D. Record the list in the risk register, discuss potential responses and make a note to update the RBS.
+
+162. Who might not be your project's stakeholders?
+A. Project team members
+B. Project management team
+C. Customer/User
+D. Performing organizations
+E. Sponsor
+F. People that are not impacted by your project
+ANSWER: F. People that are not im- pacted by your project
+
+163. One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest /
+A. Monitor
+B. Keep satisfied
+C. Manage closely
+D. Keep informed
+
+164. All the following are characteristics of a project EX- CEPT:
+A. It is temporary
+B. It has a definite beginning and end
+C. It has interrelated activities
+D. It repeats itself every month
+ANSWER: D. It repeats itself every month
+
+165. We discussed three types of matrix organizations, they are:
+A. Light, Medium and Heavy
+B. Weak, Medium Strength and Strong
+C. Weak, Balanced and Strong
+D. Light, Mid-strength and Strong
+ANSWER: C. Weak, Balanced and Strong
+
+166. The three components of the triple constraint are:
+A. Scope, Cost, Time
+B. Scope, Quality, Cost
+C. Scope, Performance, Cost
+D. Scope, Performance, Time
+ANSWER: A. Scope, Cost, Time
+
+167. Effective project integration usually requires an em- phasis on:
+A. The careers of the team members
+B. Timely updates to the project management plan
+C. Effective communication at key interface points
+D. Product control
+ANSWER: C. Effective communica- tion at key interface points
+
+168. One of the stakeholders of the project contacts the project manager to discuss some additional scope they would like to add to the project. The project manager asks for details in writing and then works through the Control Scope process. What should the project manager do next when the evaluation of the requested scope is complete?
+A. Ask the stakeholder if any more changes are expect- ed
+B. Complete integrated change control
+C. Make sure the impact of the change is understood by the stakeholder
+D. Find out the root cause of why the scope was not identified during project planning
+ANSWER: B. Complete integrated change control
+
+169. The Project Scope Statement should include the fol- lowing:
+A. Project exclusions, project constraints, project plan.
+B. Project deliverables, project constraints, project team members.
+C. Project deliverables, project constraints, project as- sumptions.
+D. Project exclusions, project charter , project assump- tions.
+ANSWER: C. Project deliverables, project constraints, pro- ject assumptions.
+
+170. True or False: The WBS should completely depict the scope of your project that if something is not in the WBS it is because it is NOT part of the project.
+A. False
+B. True
+ANSWER: B. True
+
+171. True or False: The Forward Pass is used through the activities to determine the critical path & available float of the project.
+A. True
+B. False
+ANSWER: B. False
+
+172. True or False: The Project Budget is equal to only the Cost Baseline budget.
+A. True
+B. False
+ANSWER: B. False
+
+173. True or False: When it comes to projects, the emphasis is on strategic quality management. Quality is not an accident, quality is part of the plan, and quality is everyone's job.
+A. False
+B. True
+ANSWER: B. True
+
+174. True or False: The term resources refers to not only people, it also includes money or materials or equip- ment.
+A. True
+B. False
+ANSWER: A. True
+
+175. Two team members disagree on how to solve a pro- ject issue. They express their disagreement and then engage in a professional debate. This is an example of:
+A. Unrealistic conflict.
+B. Unproductive conflict.
+C. Healthy conflict.
+D. Unhealthy conflict.
+ANSWER: C. Healthy conflict.
+
+176. You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager and suppose that the other project manager will support you in the future. The truth is you wanted this person working on your project. The conflict resolution approach you have used is
+A. Compromising
+B. Smoothing
+C. Confronting
+D. Forcing
+ANSWER: B. Smoothing
+
+177. True or False: The sender is responsible to provide feedback to acknowledge that the sent message has been received and understood. The receiver is respon- sible to make sure the sent message is clear , complete, and appropriate.
+A. True
+B. False
+ANSWER: B. False
+
+178. A useful tool in identifying risks is the SWOT analysis. What does SWOT stand for?
+A. Strengths, obstacles, weaknesses, and threats
+B. Strengths, opportunities, winners, and threats
+C. Scope, opportunities, weaknesses, and time
+D. Strengths, opportunities, weaknesses, and threats
+ANSWER: D. Strengths, opportu- nities, weaknesses, and threats
+
+179. If the response you choose is to accept a risk this means that:
+A. You actively do not con- sider the risk but establish contingency plan.
+B. You change your plans so that you eliminate the risk.
+C. You change your plan so that another party will be responsible for the risk.
+D. You create your plan to reduce the probability and/or the impact of the risk.
+
+180. True or False: An important part of the project scope statement is exclusions or out of scope items.
+A. False
+B. True
+ANSWER: B. True
+
+181. True or False: If "develop online modules" must be 100% completed before "review online modules" can begin,that is called a finish to start relationship.
+A. True
+B. False
+ANSWER: A. True
+
+182. In a project context, risk is defined as:
+A. The probability of an event having a positive or negative effect on at least one project objective.
+B. The impact of not completing the project on time and within budget.
+C. An uncertain event that, if it occurs, will have a positive or negative effect on at least one project ob- jective.
+D. An uncertain event that, if it occurs, will have a negative effect on at least one project objective.
+ANSWER: C. An uncertain event that, if it occurs, will have a pos- itive or negative effect on at least one project objec- tive.
+
+183. The purpose of capturing lessons learned is:
+A. To show stakeholders how difficult the project was so that next time their demands will not be so high.
+B. To capture project failures so that you can avoid the
+C. To document who performed well on the project and who did not so that poor performers can be pun- ished.
+D. To show that you are following project manage- ment best practices and therefore you are a superior project manager .
+ANSWER: B. To capture project fail- ures so that you can avoid the reasons for failure next time. reasons for failure next time.
+
+184. True or False: The primary output from the identifica- tion of risks is the stakeholder register .
+A. False
+B. True
+ANSWER: A. False
+
+185. You and your team have identified a risk that is a threat to your ability to successfully meet project ob- jectives. The risk involves team members from your compa- ny performing work which requires training, certifi- cation, and many hours of experience. You have one newly certified team member and others who are still in training. Which do you think is your best response to this risk?
+A. Acknowledge your lack of expertise and set aside some contingency reserve to cover the risk.
+B. Change the scope of the project so that this type of work is excluded and introduce a new risk, that of an unhappy sponsor .
+C. Let the team do the work and see what happen, do not prepare any other response.
+D. You have budget to hire external resources and there is a vendor you can hire who specialized in this type of work, hire them.
+ANSWER: D. You have budget to hire external resources and there is a vendor you can hire who specialized in this type of work, hire them.
+
+186. True or False: A Project is defined as being unique and temporary, with an undefined start and finish
+A. True
+B. False
+ANSWER: B. False
+
+187. You are beginning to staff your project. Which of the following will be used in developing and/or communi- cating roles and responsibilities?
+A. Control chart
+B. Run chart
+C. Pareto chart
+D. Organization chart
+ANSWER: D. Organization chart
+
+188. Consider a scenario in which you learn that your project is running two weeks behind schedule. How would you know if it is acceptable to be two weeks late?
+A. Ask your executive management team
+B. If the schedule baseline shows you are two weeks late, then it is not acceptable
+C. If the team tells you the work cannot be completes any earlier than it is acceptable
+D. Your variance thresholds should be documented in your project management plan, look there for guid- ance.
+ANSWER: D. Your variance thresh- olds should be document- ed in your project man- agement plan, look there for guidance.
+
+189. True or False: Your project might pay more in order to reduce the schedule when using Crashing approach, but that is not often true if using Fast Tracking ap- proach
+A. True
+B. False
+ANSWER: A. True
+
+190. During status review meetings to evaluate project per- formance and progress, which tool or technique is NOTpreferred to use?
+A. Variance analysis
+B. Trend analysis
+C. Earned Value Management (EVM)
+D. Requirement analysis
+ANSWER: D. Requirement analysis
+
+191. Which one is not the different between assumptions and constraints?
+A. Assumptions are believed to be true, while con- straints are true in nature.
+B. Constraints are believed to be true, while assump- tions are true in nature.
+C. Assumptions are good for the project, while con- straints are not good, most of the time.
+D. If assumptions become false, it is bad news for the project. However , if constraints are false, it is good.
+ANSWER: B. Constraints are believed to be true, while assump- tions are true in nature.
+
+192. If the response you choose is to exploit a risk this means that:
+A. You actively do not consider the risk but establish contingency plan.
+B. You add steps to your plans to make certain the opportunity is captured
+C. You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.
+D. You create your plan to increase the probability and/or the impact of the opportunity.
+ANSWER: B. You add steps to your plans to make certain the opportunity is captured
+
+193. B. Keep satisfied One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / high power , what should the Project Manager do?
+A. Monitor
+B. Keep satisfied
+C. Manage closely
+D. Keep informed
+
+194. Your Cost Performance Index (CPI) is lesser than 1 means you are:
+A. on budget.
+B. under budget.
+C. over budget.
+ANSWER: C. over budget.
+
+195. You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interest- ed in it either . How would you classify him?
+A. Supportive
+B. Neutral
+C. Unaware
+D. Resistant
+ANSWER: B. Neutral
+
+196. Scope creep results in all of the followings, except:
+A. Completion delays
+B. Escalation of costs
+C. Increases in project complexity
+D. Decreases in project complexity
+ANSWER: D. Decreases in project complexity
+
+197. Your team member informs you that the test system must be refreshed with your test data before testing can begin. This dependency is
+A. Discretionary
+C. Mandatory
+B. Internal
+D. External
+ANSWER: C. Mandatory
+
+198. True or False: Earned value integrates schedule, bud- get and quality and uses monetary values to assess project status.
+A. False
+B. True
+ANSWER: A. False
+
+199. If the response you choose is to mitigate a risk this means that:
+A. You actively do not consider the risk but establish contingency plan.
+B. You change your plans so that you eliminate the risk.
+C. You change your plan so that another party will be responsible for the risk.
+D. You create your plan to reduce the probability and/or the impact of the risk.
+ANSWER: D. You create your plan to reduce the probability and/or the impact of the risk.
+
+200. During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in you Risk Breakdown Structure (RBS). How should you respond?
+A. Chastise him for making up risks which cannot exist because there is not a category for such risks.
+B. Ignore him and move on to another risk identified by a different team member .
+C. Thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.
+D. Record the list in the risk register, discuss potential responses and make a note to update the RBS.
+ANSWER: D. Record the list in the risk register , discuss potential responses and make a note to update the RBS.
+
+201. The WBS is used to derive all but one of the following:
+A. The project schedule baseline
+B. The business need for the project
+C. The project cost performance baseline
+D. The activity list
+ANSWER: B. The business need for the project
+
+202. In Earned Value Management Technique, you can compute the Estimate At Completion (EAC) by apply- ing which of following formula? (Notes: BAC: Budget At Completion)
+A. EAC = BAC + CPI
+B. EAC = BAC / CP|
+C. EAC = BAC - SPI
+D. EAC = BAC * CPI
+ANSWER: B. EAC = BAC / CP|
+
+203. Different estimating techniques serve different pur- pose, which of the following statements are correct (choose 2 answers)?
+A. When activity duration or resource quantities are uncertain, use top-down estimating techniques.
+B. When detail is available and accuracy is needed, use bottom-up estimating techniques.
+C. When activity duration or resource quantities are uncertain, use bottom-up estimating techniques.
+D. When detail is available and accuracy is needed, use top-down estimating techniques.
+ANSWER: A. When activity duration or resource quantities are uncertain, use top-down estimating techniques.
+
+204. An output of the Close Project or Close Phase process is the creation of: A
+A. Project archives
+B. A project charter
+C. A project management plan
+D. A risk management plan
+E. A communication plan
+
+205. Which one of these situations most closely represents scope creep:
+A. The project scope changes through the use of a formal change control process.
+B. The project scope was used to create a WBS that was used to create estimates and a schedule.
+C. The project scope keeps changing and team mem- bers are not sure why and the project seems like it will never end.
+D. The scope of the project is clearly agreed upon by the key project stakeholders. C
+
+206. True or False: You should compare your project perfor- mance against the performance measurement base- line to look for potential changes in the project.
+A. True
+B. False A
+
+207. A good change process will:
+A. Require the same level of approval for all changes.
+B. Have change thresholds that are appropriate for the type of change.
+C. Be very complex in order to discourage changes.
+D. Allow the project manager to approve all changes. B
+
+208. True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of A the work to be executed just by the Project Manager .
+A. False
+B. True
+
+209. A significant event in a project that may indicate com- pletion of a major phase is a/an:
+A. Activity
+B. Milestone
+C. Work package
+D. Deliverable B
+
+210. If "review online modules" needs to begin before "de- velop online modules" can finish, that is called a:
+A. Finish to start relationship.
+B. Start to finish relationship.
+C. Finish to finish relationship.
+D. Start to start relationship. C
+
+211. To calculate late finish (LF) and late start (LS) perform a:
+A. Critical pass
+B. Backward pass
+C. Forward pass
+D. Lateral pass B
+
+212. The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path?
+A. 11
+B. 13 C
+C. 14
+D. 9
+
+213. Once the logic of a network is laid out, the project manager will conduct a forward pass and a backward pass through the network. This will provide informa- tion regarding ______ and will identify the ______.
+A. Resource shortages, high risk activities
+B. The total duration of the project, critical path
+C. The slack for each activity, high risk activities
+D. The high risk activities, non-critical path B
+
+214. True or False: Your project might pay more in order to reduce the schedule when using Fast Tracking approach, but that is not often true if using Crashing approach.
+A. True
+B. False B
+
+215. A past project took 20,000 hours to complete. Your new project is adding some additional scope and that cope is estimated to take 10,000 additional hours. There is some work that was completed in the previ- ous project that will not be completed in this project. That work is estimated at 5,000 hours. Labor rates have increased 10%, the old rate was $25 per hour . Your estimate for the new project is $687,500. Which estimating method is used?
+A. Parametric estimating
+B. Analogous estimating
+C. Bottom-up estimating
+D. Three-point estimating C
+
+216. True or False: Using bottom-up estimating techniques when activity durations or resource quantities are un- certain.
+A. True
+B. False B
+
+217. True or False: The Project Budget is equal to the Cost Baseline budget plus Management Reserve.
+A. True
+B. False A
+
+218. True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.
+A. False
+B. True A
+
+219. True or False: Quality management is the job done by project manager himself/herself to determine quality policies, objectives, and responsibilities so that the project will satisfy the needs for which it was under- taken
+A. False
+B. True A
+
+220. True or False: Product quality focuses on the goods and services.
+A. False
+B. True B
+
+221. True or False: Performing quality assurance within the context of a project involves taking actions to elimi- nate causes of unsatisfactory project performance. B
+A. False
+B. True
+
+222. True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.
+A. False
+B. True B
+
+223. Which one of these should be the view of conflict?
+A. Caused by troublemakers
+B. Often beneficial
+C. Should be avoided
+D. Must be suppressed B
+
+224. True or False: Each person involved in the project should be assigned, but doesn't always need to know his or her role and responsibility.
+A. True
+B. False B
+
+225. When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:
+A. Providing subject matter expertise
+B. Supervising the work
+C. Not completing the work
+D. Completing the work D
+
+226. True or false, a project manager spend most of his/her time communicating
+A. False
+B. True B
+
+227. Who should take the most responsibility for clear and effective communication?
+A. The Communications Manager
+B. The receiver
+C. The sender and the receiver
+D. The sender C
+
+228. True or False: The primary goal of project risk manage- ment is to maximize the likelihood and impact of neg- ative events or threats and to minimize the likelihood and impact of positive events or opportunities
+A. False
+B. True A
+
+229. If the response you choose is to enhance a risk this means that:
+A. You actively do not consider the risk but establish contingency plan.
+B. You add steps to your plans to make certain the opportunity is captured.
+C. You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity
+D. You create your plan to increase the probability and/or the impact of the opportunity. D
+
+230. Who is the stakeholder that will timately use the prod- uct or service you are creating?
+A. Project Team
+B. Project Manager
+C. Customer/User
+D. Sponsor C
+
+231. If a difficult stakeholder has low interest and low pow- er then as the project manager you:
+A. Can try to move them to be high interest and high power so that they are happy and do not get in your way.
+B. Can try to move them to be high interest and low power so they do not get in your way.
+C. Can monitor them, but do not bore them with ex- cessive communication.
+D. Can ignore them, they are as you need them to be. C
+
+232. True or False: The Project Manager is responsible for stakeholder expectations management
+A. False
+B. True B
+
+233. A project manager's primary responsibility is to de- liver the product of the project within project con- straints. Actions taken and changes made to the benefit of one constraint could negatively affect another . Which of the following best describes the major constraints on a project?
+A. Scope, number of resources, and cost
+B. Scope, cost, and schedule
+C. Scope, schedule, cost, quality, risk, resources, and customer satisfaction
+D. Schedule, cost, and number of changes C
+
+234. True or False: The Project Charter is a document is- sued by the project initiator or sponsor that formally authorizes the existence of a project. It provides the B project manager with the authority to apply organiza- tional resources to project activities.
+A. False
+B. True
+
+235. True or False: Effective project communication man- agement creates a bridge between stakeholders based or a shared understanding of the project and the ongoing sharing of information needed for its success
+A. True
+B. False A
+
+236. In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by ap- plying which of following formula?
+A. SPI = EV / PV
+B. SPI = SV / PV
+C. SPI - CV / PV
+D. SP| = AC / PV A
+
+237. True or False: A Project is defined as being unique and temporary, with an defined start and finish.
+A. True
+B. False A
+
+238. In a matrix-based organization:
+A. Team members are always assigned to the project full time.
+B. A project manager is not assigned to the team.
+C. The project manager acts as manager of the team.
+D. The functional manager has stronger power than E the project manager's power .
+E. The power of project manager and the power of managers of teams are depending on the organiza- tion's specific matrix type.
+
+239. True or False: The Project Charter is a document that formally authorizes the existence of a project. It also document initial requirements that satisfy the stake- holder's needs and expectations.
+A. False
+B. True B
+
+240. Which one is not the causes of scope creep?
+A. Poorly defined objectives
+B. Lack of defined change control process
+C. Changing stakeholder perspectives
+D. Increased understanding of what is takes to get it done
+E. Ability to say "NO" E
+
+241. You are the project manager of the large project and you are requesting your team members to create the work breakdown structure. Some of team members are angry that you are asking them to do "extra work". Which of the following is the best thing you could tell the members to convince them to use work break- down structure?
+A. Work breakdown structure will prevent work from slipping through the cracks
+B. Work breakdown structure is of greater value on large project
+C. Work breakdown structure is best when the project A involves contracts
+D. Work breakdown structure is the only way to iden- tify risks
+
+242. During project executing, a team member comes to the project manager because he is not sure what work he needs to accomplish on the project. Which of the following documents contains detailed descriptions of work packages?
+A. WBS dictionary
+B. Activity list
+C. Project scope statement
+D. Scope management plan A
+
+243. If "develop online modules" needs to begin before "review online modules" can begin, that is called a:
+A. Finish to start relationship.
+B. Start to finish relationship.
+C. Finish to finish relationship.
+D. Start to start relationship. D
+
+244. True or False: The Forward Pass is used through the activities to determine the total duration of the pro- ject.
+A. True
+B. False A
+
+245. True or False: The Fast Tracking is the approach to re-plan the work and try to perform more overlapping sequential activities to be in parallel.
+A. True
+B. False A
+
+246. A cost can be either variable or fixed. Which of the following statements are correct (choose 2 answers)?
+A. Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages
+B. Fixed costs: These costs do not change as produc- tion changes. Examples include the cost of setup, rent, utilities, etc.
+C. Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.
+D. Variable costs: These costs do not change as pro- duction changes. Examples include the cost of setup, rent, utilities, etc. A B
+
+247. Which one of these most correctly defines contin- gency reserve?
+A. Per our lesson, management reserve and contin- gency are exactly the same.
+B. Contingency reserve is not tied to any specific work packages nor activities.
+C. Contingency reserve is tied to specific work pack- ages or activities.
+D. Contingency reserve is tied to only one specific milestone. C
+
+248. Eared value management integrates scope, cost, and schedule measures to:
+A. assess communication effectiveness among project team members.
+B. assess whether all requirements were met D
+C. develop a preliminary budget.
+D. assess project performance and progress.
+
+249. True or False: Your role as the project manager during quality assurance is to work with a quality assurance manager who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your cus- tomer .
+A. False
+B. True A
+
+250. True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet pro- ject objectives and product requirements.
+A. False
+B. True A
+
+251. Which one of below situations is not correct when discussing about Responsibility Assignment Matrix?
+A. Two team members are consulted about the same task.
+B. Two team members are informed about the same task.
+C. Two team members are responsible for the same task
+D. Two team members are accountable for the same task. D
+
+252. Some of the major sources of conflict that a project manager may infiuence are: B
+A. Project management, project priorities, project team
+B. Personality conflict, schedules, resources
+C. Project charter , schedules, resources
+D. Personality conflict, network diagram, resources
+
+253. Which one of these is not the approaches to conflict discussed in the Project Human Resources Manage- ment Lesson?
+A. Confronting
+B. Compromising
+C. Smoothing
+D. Forcing
+E. Avoiding
+F. Challenging F
+
+254. What does RAM stand for:
+A. Responsibility Action Matrix
+B. Responsibility Activity Matrix
+C. Responsibility Ambiguity Matrix
+D. Responsibility Assignment Matrix D
+
+255. true or false, a project manager spend most of his/her time communicating.
+A. False
+B. True B
+
+256. You are beginning to staff your project. Which of the following will NOT be used in developing and/or com- municating roles and responsibilities?
+A. WBS
+B. Pareto chart| B
+C. Responsibility Assignment Matrix
+D. Organization chart
+
+257. Upward communication is communication to/from:
+A. Your senior management.
+B. Your social groups.
+C. Your direct reports.
+D. Your peers. A
+
+258. True or False: A positive risk is an opportunity, a neg- ative risk is a threat.
+A. False
+B. True B
+
+259. When you and your team know that a negative risk has a high likelihood of occurring and it will be very impactful if it does:
+A. You should not document the risk; it will upset your stakeholders.
+B. You should develop a response to handle this risk.
+C. You should all hope this risk does not occur .
+D. You should wait a few weeks and see what changes. B
+
+260. Who is the stakeholder that has the most influence on your current running project?
+A. Project Team
+B. Investors
+C. Competitors
+D. Sponsor D
+
+261. Given 14.000 USD is the most likely of the estimated cost of the activity, 8.000USD is the optimistic val- ue and 26.000USD is the pessimistic one. By using C the PERT (Program Evaluation and Review Technique) analysis to calculate the expected activity cost, which of the following is the result?
+A. 16.000 USD
+B. 12.000 USD
+C. 15.000 USD
+D. 21.000 USD
+
+262. In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by ap- plying which of following formula?
+A. SPI = EV / PV
+B. SPI = SV / PV
+C. SPI = CV I PV
+D. SPI = AC / PV A
+
+263. We discussed four types of organization structures, they are:
+A. Functional, Matrix-Based, Projectized and Compos- ite
+B. Weak, Medium, Strong and Projectized
+C. Weak, Balanced, Strong and Projectized
+D. Functional, Weak, Strong and Composite A
+
+264. The Scope Management section of your project plan document would include inform
+A. How to ask for more money for the project.
+B. Who can suggest changes to the project.
+C. How risks are to be managed.
+D. What type of scheduling software to use. B
+
+265. Your project team is customer focused and often agrees to incorporate many small scope changes throughout the project execution. The changes are documented in an issues log. Which of the following is not a potential problem?
+A. Changes may not be integrated across the whole project
+B. Changes with impacts on cost or time will be elevat- ed to the Change Control Board.
+C. Management of product specifications and config- uration become more difficult.
+D. Many small changes may accumulate to create trouble for one of the project objectives. B
+
+266. One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / low power , what should the Project Manager do?
+A. Manage closely
+B. Keep informed
+C. Keep satisfied
+D. Monitor D
+
+267. True or False: Earned value integrates scope, schedule and budget and uses monetary values to assess pro- ject status.
+A. False
+B. True B
+
+268. You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him? A
+A. Supportive
+B. Neutral
+C. Unaware
+D. Leading
+
+269. You and another project manager disagree over whether a team member should work on your team or on her leam. You decide that the team member can work for the other project manager in the afternoon and the other project manager says it is OK for the team member to work for you in the morning. The truth is you both wanted this person fulltime. The conflict resolution approach you have both used is:
+A. Compromising
+B. Smoothing
+C. Confronting
+D. Forcing A
+
+270. The discipline of quality management complements the discipline of project management. Both recognize all but one of the following
+A. Customer satisfaction
+B. Prevention over inspection
+C. Continuous improvement
+D. Project team responsibility D
+
+271. True or False: A Project is defined as being unique and temporary, with an undefined start and finish.
+A. True
+B. False B
+
+272. A The person who should be in control of the project during project planning is the
+A. Project manager
+B. Team member
+C. Functional manager
+D. Sponsor
+
+273. During a project team meeting, a team member sug- gests an enhancement to the scope that is beyond the cope of the project charter . The project manager points out that the team needs to concentrate on completing all the work and only the work required. This is an example of:
+A. Change management
+B. Scope management
+C. Quality analysis
+D. Scope decomposition B
+
+274. Given Tm is the most likely of the estimated duration of the activity, To is the optimistic value and Tp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected activity duration (Te) using which of the weighted av- erage of these three estimates?
+A. Te = (Tm + 4*To + Tp)/6 В. Te = (To + 4*Tp + Tm)/6 С. Te = (Tp + 4*Tm + To)/6
+D. Te = (Tm + To + Tp)/3 C
+
+275. In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula? C
+A. SV = EV / PV
+B. SV = EV - AC
+C. SV = EV - PV
+D. SV = EV / AC
+
+276. A project manager has received some help from the team, and she needs help from them again so that she can create a detailed project budget. Which project management process group is she in?
+A. Initiating
+B. Planning
+C. Executing
+D. Monitoring and controlling
+E. Closing B
+
+277. You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other . Today is the end of day 3. Using the following project status chart to calculate project current BAC.
+A. BAC = $2,500
+B. BAC = $3,100
+C. BAC = $3,250
+D. BAC = $4,000
+E. BAC = $3,000
+F. BAC = $2,200 D
+
+278. True or False: When you choose to transfer your pro- ject risk to a third party, it may give rise to that did not exist prior to the transfer . A
+A. True
+B. False
+
+279. True or False: It should not to add extra cost to the es- timates when you are concerned that your estimates might not be correct, especially if you think they are too low.
+A. True
+B. False A
