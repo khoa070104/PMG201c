@@ -5,6 +5,10 @@ export const MIN_OPTIONS_PER_QUESTION = 2
 export const MAX_OPTIONS_PER_QUESTION = 6
 export const PROGRESS_COOKIE_KEY = 'pmg201c_progress'
 export const PROGRESS_COOKIE_DAYS = 30
+export const LEARNING_PART_COUNT = 5
+export const QUICK_TARGET_STREAK = 2
+export const MEMORY_TARGET_STREAK = 3
+export const MEMORY_SPACING_STEPS = [3, 5, 10] as const
 
 export const UI_TEXT = {
   loading: 'Đang tải và xử lý câu hỏi...',

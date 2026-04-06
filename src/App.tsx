@@ -1,8 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   APP_TITLE,
+  LEARNING_PART_COUNT,
+  MEMORY_SPACING_STEPS,
+  MEMORY_TARGET_STREAK,
   PROGRESS_COOKIE_DAYS,
   PROGRESS_COOKIE_KEY,
+  QUICK_TARGET_STREAK,
   TEST_QUESTION_COUNT,
   UI_TEXT,
 } from './constants'
@@ -18,8 +22,12 @@ function random50(questions: QuestionItem[]) {
 interface ProgressCookieData {
   mode: StudyMode
   flashIndex: number
-  quickDone: Record<number, boolean>
-  memoryPoint: Record<number, number>
+  quickStreaks: Record<number, number>
+  memoryStreaks: Record<number, number>
+  quickPartIndex: number
+  memoryPartIndex: number
+  quickQueue: number[]
+  memoryQueue: number[]
   testAnswers: Record<number, string>
   testSetIds: number[]
   testIndex: number
@@ -29,12 +37,31 @@ interface ProgressCookieData {
 const DEFAULT_PROGRESS: ProgressCookieData = {
   mode: 'flashcard',
   flashIndex: 0,
-  quickDone: {},
-  memoryPoint: {},
+  quickStreaks: {},
+  memoryStreaks: {},
+  quickPartIndex: 0,
+  memoryPartIndex: 0,
+  quickQueue: [],
+  memoryQueue: [],
   testAnswers: {},
   testSetIds: [],
   testIndex: 0,
   testSubmitted: false,
+}
+
+function buildQuestionParts(ids: number[]) {
+  const chunkSize = Math.ceil(ids.length / LEARNING_PART_COUNT)
+  return Array.from({ length: LEARNING_PART_COUNT }, (_, idx) => {
+    const start = idx * chunkSize
+    return ids.slice(start, start + chunkSize)
+  })
+}
+
+function insertAt(queue: number[], id: number, position: number) {
+  const next = [...queue]
+  const normalizedPos = Math.max(0, Math.min(position, next.length))
+  next.splice(normalizedPos, 0, id)
+  return next
 }
 
 function readProgressCookie(): ProgressCookieData {
@@ -48,8 +75,12 @@ function readProgressCookie(): ProgressCookieData {
     return {
       mode: parsed.mode ?? DEFAULT_PROGRESS.mode,
       flashIndex: Math.max(0, parsed.flashIndex ?? 0),
-      quickDone: parsed.quickDone ?? {},
-      memoryPoint: parsed.memoryPoint ?? {},
+      quickStreaks: parsed.quickStreaks ?? {},
+      memoryStreaks: parsed.memoryStreaks ?? {},
+      quickPartIndex: Math.max(0, parsed.quickPartIndex ?? 0),
+      memoryPartIndex: Math.max(0, parsed.memoryPartIndex ?? 0),
+      quickQueue: parsed.quickQueue ?? [],
+      memoryQueue: parsed.memoryQueue ?? [],
       testAnswers: parsed.testAnswers ?? {},
       testSetIds: parsed.testSetIds ?? [],
       testIndex: Math.max(0, parsed.testIndex ?? 0),
@@ -73,19 +104,57 @@ function App() {
   const [mode, setMode] = useState<StudyMode>(initialProgress.mode)
   const [flashIndex, setFlashIndex] = useState(initialProgress.flashIndex)
   const [flipped, setFlipped] = useState(false)
-  const [quickDone, setQuickDone] = useState<Record<number, boolean>>(initialProgress.quickDone)
-  const [memoryPoint, setMemoryPoint] = useState<Record<number, number>>(initialProgress.memoryPoint)
+  const [quickStreaks, setQuickStreaks] = useState<Record<number, number>>(initialProgress.quickStreaks)
+  const [memoryStreaks, setMemoryStreaks] = useState<Record<number, number>>(
+    initialProgress.memoryStreaks,
+  )
+  const [quickPartIndex, setQuickPartIndex] = useState(initialProgress.quickPartIndex)
+  const [memoryPartIndex, setMemoryPartIndex] = useState(initialProgress.memoryPartIndex)
+  const [quickQueue, setQuickQueue] = useState<number[]>(initialProgress.quickQueue)
+  const [memoryQueue, setMemoryQueue] = useState<number[]>(initialProgress.memoryQueue)
+  const [quickSelected, setQuickSelected] = useState('')
+  const [memorySelected, setMemorySelected] = useState('')
+  const [quickFeedback, setQuickFeedback] = useState<{
+    questionId: number
+    correct: boolean
+    answerKey: string
+  } | null>(null)
+  const [memoryFeedback, setMemoryFeedback] = useState<{
+    questionId: number
+    correct: boolean
+    answerKey: string
+  } | null>(null)
   const [testSet, setTestSet] = useState<QuestionItem[]>([])
   const [testAnswers, setTestAnswers] = useState<Record<number, string>>(initialProgress.testAnswers)
   const [testIndex, setTestIndex] = useState(initialProgress.testIndex)
   const [testSubmitted, setTestSubmitted] = useState(initialProgress.testSubmitted)
   const restoredRef = useRef(false)
+  const [quickPending, setQuickPending] = useState<{
+    questionId: number
+    isCorrect: boolean
+    nextStreak: number
+  } | null>(null)
+  const [memoryPending, setMemoryPending] = useState<{
+    questionId: number
+    isCorrect: boolean
+    nextStreak: number
+  } | null>(null)
 
   const current = questions[flashIndex] ?? null
-  const quickProgress = Object.values(quickDone).filter(Boolean).length
+  const questionIdMap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions])
+  const questionParts = useMemo(
+    () => buildQuestionParts(questions.map((q) => q.id)),
+    [questions],
+  )
+  const quickCurrent = questionIdMap.get(quickQueue[0]) ?? null
+  const memoryCurrent = questionIdMap.get(memoryQueue[0]) ?? null
+  const quickProgress = useMemo(
+    () => questions.filter((q) => (quickStreaks[q.id] ?? 0) >= QUICK_TARGET_STREAK).length,
+    [questions, quickStreaks],
+  )
   const memoryDone = useMemo(
-    () => questions.filter((q) => (memoryPoint[q.id] ?? 0) >= 2).length,
-    [memoryPoint, questions],
+    () => questions.filter((q) => (memoryStreaks[q.id] ?? 0) >= MEMORY_TARGET_STREAK).length,
+    [memoryStreaks, questions],
   )
   const flashProgressPercent = questions.length ? ((flashIndex + 1) / questions.length) * 100 : 0
   const quickProgressPercent = questions.length ? (quickProgress / questions.length) * 100 : 0
@@ -94,6 +163,12 @@ function App() {
     ? (Object.keys(testAnswers).length / testSet.length) * 100
     : 0
   const testCurrent = testSet[testIndex] ?? null
+  const quickFeedbackVisible = Boolean(
+    quickCurrent && quickFeedback && quickFeedback.questionId === quickCurrent.id,
+  )
+  const memoryFeedbackVisible = Boolean(
+    memoryCurrent && memoryFeedback && memoryFeedback.questionId === memoryCurrent.id,
+  )
   const score = useMemo(() => {
     if (!testSet.length) return 0
     return testSet.reduce((total, question) => {
@@ -112,9 +187,133 @@ function App() {
     setTestSubmitted(false)
   }
 
+  const loadQuickPart = useCallback(
+    (partIdx: number) => {
+      const part = questionParts[partIdx] ?? []
+      setQuickPartIndex(partIdx)
+      setQuickQueue(part)
+      setQuickSelected('')
+      setQuickFeedback(null)
+      setQuickPending(null)
+    },
+    [questionParts],
+  )
+
+  const loadMemoryPart = useCallback(
+    (partIdx: number) => {
+      const part = questionParts[partIdx] ?? []
+      setMemoryPartIndex(partIdx)
+      setMemoryQueue(part)
+      setMemorySelected('')
+      setMemoryFeedback(null)
+      setMemoryPending(null)
+    },
+    [questionParts],
+  )
+
+  const answerQuick = (selectedKey?: string) => {
+    const resolvedSelected = selectedKey ?? quickSelected
+    if (!quickCurrent || !resolvedSelected || !quickCurrent.answerKey) return
+    if (quickPending?.questionId === quickCurrent.id) return
+
+    const isCorrect = resolvedSelected === quickCurrent.answerKey
+    const currentStreak = quickStreaks[quickCurrent.id] ?? 0
+    const nextStreak = isCorrect ? currentStreak + 1 : 0
+
+    setQuickSelected(resolvedSelected)
+    setQuickStreaks((prev) => ({ ...prev, [quickCurrent.id]: nextStreak }))
+    setQuickFeedback({ questionId: quickCurrent.id, correct: isCorrect, answerKey: quickCurrent.answerKey })
+    setQuickPending({
+      questionId: quickCurrent.id,
+      isCorrect,
+      nextStreak,
+    })
+  }
+
+  const answerMemory = (selectedKey?: string) => {
+    const resolvedSelected = selectedKey ?? memorySelected
+    if (!memoryCurrent || !resolvedSelected || !memoryCurrent.answerKey) return
+    if (memoryPending?.questionId === memoryCurrent.id) return
+
+    const isCorrect = resolvedSelected === memoryCurrent.answerKey
+    const currentStreak = memoryStreaks[memoryCurrent.id] ?? 0
+    const nextStreak = isCorrect ? currentStreak + 1 : 0
+
+    setMemorySelected(resolvedSelected)
+    setMemoryStreaks((prev) => ({ ...prev, [memoryCurrent.id]: nextStreak }))
+    setMemoryFeedback({
+      questionId: memoryCurrent.id,
+      correct: isCorrect,
+      answerKey: memoryCurrent.answerKey,
+    })
+    setMemoryPending({
+      questionId: memoryCurrent.id,
+      isCorrect,
+      nextStreak,
+    })
+  }
+
+  const moveQuickNext = useCallback(() => {
+    setQuickQueue((prev) => {
+      if (prev.length === 0) return prev
+      const [head, ...rest] = prev
+      if (!quickPending || quickPending.questionId !== head) return prev
+      if (quickPending.isCorrect) {
+        if (quickPending.nextStreak >= QUICK_TARGET_STREAK) return rest
+        return [...rest, head]
+      }
+      return insertAt(rest, head, Math.min(1, rest.length))
+    })
+    setQuickSelected('')
+    setQuickFeedback(null)
+    setQuickPending(null)
+  }, [quickPending])
+
+  const moveMemoryNext = useCallback(() => {
+    setMemoryQueue((prev) => {
+      if (prev.length === 0) return prev
+      const [head, ...rest] = prev
+      if (!memoryPending || memoryPending.questionId !== head) return prev
+      if (memoryPending.isCorrect) {
+        if (memoryPending.nextStreak >= MEMORY_TARGET_STREAK) return rest
+        const spacing =
+          MEMORY_SPACING_STEPS[
+            Math.min(memoryPending.nextStreak - 1, MEMORY_SPACING_STEPS.length - 1)
+          ]
+        return insertAt(rest, head, Math.min(spacing, rest.length))
+      }
+      return insertAt(rest, head, Math.min(1, rest.length))
+    })
+    setMemorySelected('')
+    setMemoryFeedback(null)
+    setMemoryPending(null)
+  }, [memoryPending])
+
   const goPrevQuestion = useCallback(() => {
     if (mode === 'test') {
       setTestIndex((value) => Math.max(0, value - 1))
+      return
+    }
+    if (mode === 'quick') {
+      setQuickFeedback(null)
+      setQuickPending(null)
+      setQuickSelected('')
+      setQuickQueue((prev) => {
+        if (prev.length <= 1) return prev
+        const last = prev[prev.length - 1]
+        return [last, ...prev.slice(0, -1)]
+      })
+      return
+    }
+    if (mode === 'memory') {
+      setMemoryFeedback(null)
+      setMemoryPending(null)
+      setMemorySelected('')
+      setMemoryQueue((prev) => {
+        if (prev.length <= 1) return prev
+        const last = prev[prev.length - 1]
+        return [last, ...prev.slice(0, -1)]
+      })
       return
     }
     setFlashIndex((value) => Math.max(0, value - 1))
@@ -126,9 +325,47 @@ function App() {
       setTestIndex((value) => Math.min(testSet.length - 1, value + 1))
       return
     }
+    if (mode === 'quick') {
+      if (quickPending && quickCurrent && quickPending.questionId === quickCurrent.id) {
+        moveQuickNext()
+        return
+      }
+      setQuickFeedback(null)
+      setQuickSelected('')
+      setQuickQueue((prev) => {
+        if (prev.length <= 1) return prev
+        const [first, ...rest] = prev
+        return [...rest, first]
+      })
+      return
+    }
+    if (mode === 'memory') {
+      if (memoryPending && memoryCurrent && memoryPending.questionId === memoryCurrent.id) {
+        moveMemoryNext()
+        return
+      }
+      setMemoryFeedback(null)
+      setMemorySelected('')
+      setMemoryQueue((prev) => {
+        if (prev.length <= 1) return prev
+        const [first, ...rest] = prev
+        return [...rest, first]
+      })
+      return
+    }
     setFlashIndex((value) => Math.min(questions.length - 1, value + 1))
     setFlipped(false)
-  }, [mode, questions.length, testSet.length])
+  }, [
+    memoryCurrent,
+    memoryPending,
+    mode,
+    moveMemoryNext,
+    moveQuickNext,
+    questions.length,
+    quickCurrent,
+    quickPending,
+    testSet.length,
+  ])
 
   useEffect(() => {
     if (!questions.length || restoredRef.current) return
@@ -142,18 +379,47 @@ function App() {
       setTestSet(restoredQuestions)
       setFlashIndex((prev) => Math.min(prev, Math.max(questions.length - 1, 0)))
       setTestIndex((prev) => Math.min(prev, Math.max(restoredQuestions.length - 1, 0)))
+
+      const restoredQuickQueue = initialProgress.quickQueue.filter((id) => idMap.has(id))
+      const restoredMemoryQueue = initialProgress.memoryQueue.filter((id) => idMap.has(id))
+      setQuickQueue(restoredQuickQueue.length ? restoredQuickQueue : questionParts[0] ?? [])
+      setMemoryQueue(restoredMemoryQueue.length ? restoredMemoryQueue : questionParts[0] ?? [])
+      setQuickPartIndex(Math.min(initialProgress.quickPartIndex, LEARNING_PART_COUNT - 1))
+      setMemoryPartIndex(Math.min(initialProgress.memoryPartIndex, LEARNING_PART_COUNT - 1))
     }, 0)
 
     return () => window.clearTimeout(timeoutId)
-  }, [initialProgress.testSetIds, questions])
+  }, [initialProgress, questionParts, questions])
+
+  useEffect(() => {
+    if (!questions.length || !restoredRef.current || quickQueue.length > 0) return
+    const nextPart = quickPartIndex + 1
+    if (nextPart < LEARNING_PART_COUNT && (questionParts[nextPart]?.length ?? 0) > 0) {
+      const timeoutId = window.setTimeout(() => loadQuickPart(nextPart), 0)
+      return () => window.clearTimeout(timeoutId)
+    }
+  }, [loadQuickPart, questionParts, questions.length, quickPartIndex, quickQueue.length])
+
+  useEffect(() => {
+    if (!questions.length || !restoredRef.current || memoryQueue.length > 0) return
+    const nextPart = memoryPartIndex + 1
+    if (nextPart < LEARNING_PART_COUNT && (questionParts[nextPart]?.length ?? 0) > 0) {
+      const timeoutId = window.setTimeout(() => loadMemoryPart(nextPart), 0)
+      return () => window.clearTimeout(timeoutId)
+    }
+  }, [loadMemoryPart, memoryPartIndex, memoryQueue.length, questionParts, questions.length])
 
   useEffect(() => {
     if (!questions.length) return
     writeProgressCookie({
       mode,
       flashIndex,
-      quickDone,
-      memoryPoint,
+      quickStreaks,
+      memoryStreaks,
+      quickPartIndex,
+      memoryPartIndex,
+      quickQueue,
+      memoryQueue,
       testAnswers,
       testSetIds: testSet.map((item) => item.id),
       testIndex,
@@ -161,10 +427,14 @@ function App() {
     })
   }, [
     flashIndex,
-    memoryPoint,
+    memoryStreaks,
     mode,
-    quickDone,
+    quickPartIndex,
+    quickQueue,
+    quickStreaks,
     questions.length,
+    memoryPartIndex,
+    memoryQueue,
     testAnswers,
     testIndex,
     testSet,
@@ -227,52 +497,54 @@ function App() {
       {mode === 'flashcard' && current && (
         <section className="card">
           <h2>#{flashIndex + 1}</h2>
-          <div className="progress-wrap">
-            <div className="progress-track">
-              <div className="progress-fill" style={{ width: `${flashProgressPercent}%` }} />
-            </div>
-            <span className="progress-label">{Math.round(flashProgressPercent)}%</span>
-          </div>
-          <div className="card-nav-shell">
-            <button className="nav-arrow" onClick={goPrevQuestion}>
-              ←
-            </button>
-            <div
-              className={`flip-card ${flipped ? 'flipped' : ''}`}
-              onClick={() => setFlipped((v) => !v)}
-              role="button"
-              tabIndex={0}
-              onKeyDown={(event) => {
-                if (event.key === 'Enter' || event.key === ' ') {
-                  event.preventDefault()
-                  setFlipped((v) => !v)
-                }
-              }}
-            >
-              <div className="flip-card-inner">
-                <article className="flip-face flip-front">
-                  <p>{current.text}</p>
-                  <ul>
-                    {current.options.map((opt) => (
-                      <li key={opt.key}>
-                        <b>{opt.key}.</b> {opt.text}
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-
-                <article className="flip-face flip-back">
-                  <p>{current.text}</p>
-                  <p className="answer-text">
-                    Đáp án đúng: <b>{current.answerKey ?? 'N/A'}</b>
-                  </p>
-                  {current.answerText && <p>{current.answerText}</p>}
-                </article>
+          <div className="progress-nav-row">
+            <div className="progress-wrap">
+              <div className="progress-track">
+                <div className="progress-fill" style={{ width: `${flashProgressPercent}%` }} />
               </div>
+              <span className="progress-label">{Math.round(flashProgressPercent)}%</span>
             </div>
-            <button className="nav-arrow" onClick={goNextQuestion}>
-              →
-            </button>
+            <div className="nav-inline">
+              <button className="nav-arrow" onClick={goPrevQuestion}>
+                ←
+              </button>
+              <button className="nav-arrow" onClick={goNextQuestion}>
+                →
+              </button>
+            </div>
+          </div>
+          <div
+            className={`flip-card ${flipped ? 'flipped' : ''}`}
+            onClick={() => setFlipped((v) => !v)}
+            role="button"
+            tabIndex={0}
+            onKeyDown={(event) => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault()
+                setFlipped((v) => !v)
+              }
+            }}
+          >
+            <div className="flip-card-inner">
+              <article className="flip-face flip-front">
+                <p>{current.text}</p>
+                <ul>
+                  {current.options.map((opt) => (
+                    <li key={opt.key}>
+                      <b>{opt.key}.</b> {opt.text}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+
+              <article className="flip-face flip-back">
+                <p>{current.text}</p>
+                <p className="answer-text">
+                  Đáp án đúng: <b>{current.answerKey ?? 'N/A'}</b>
+                </p>
+                {current.answerText && <p>{current.answerText}</p>}
+              </article>
+            </div>
           </div>
           <div className="actions">
             <button onClick={() => setFlipped((v) => !v)}>{flipped ? 'Mặt trước' : 'Lật thẻ'}</button>
@@ -280,97 +552,165 @@ function App() {
         </section>
       )}
 
-      {mode === 'quick' && current && (
+      {mode === 'quick' && quickCurrent && (
         <section className="card">
           <h2>
-            Tiến độ: {quickProgress}/{questions.length}
+            Ghi nhớ nhanh - Part {Math.min(quickPartIndex + 1, LEARNING_PART_COUNT)}/
+            {LEARNING_PART_COUNT}
           </h2>
-          <div className="progress-wrap">
-            <div className="progress-track">
-              <div className="progress-fill" style={{ width: `${quickProgressPercent}%` }} />
+          <div className="progress-nav-row">
+            <div className="progress-wrap">
+              <div className="progress-track">
+                <div className="progress-fill" style={{ width: `${quickProgressPercent}%` }} />
+              </div>
+              <span className="progress-label">{Math.round(quickProgressPercent)}%</span>
             </div>
-            <span className="progress-label">{Math.round(quickProgressPercent)}%</span>
-          </div>
-          <div className="card-nav-shell">
-            <button className="nav-arrow" onClick={goPrevQuestion}>
-              ←
-            </button>
-            <div className="card-nav-content">
-              <p>{current.text}</p>
-              <ul>
-                {current.options.map((opt) => (
-                  <li key={opt.key}>
-                    <b>{opt.key}.</b> {opt.text}
-                  </li>
-                ))}
-              </ul>
+            <div className="nav-inline">
+              <button className="nav-arrow" onClick={goPrevQuestion}>
+                ←
+              </button>
+              <button className="nav-arrow" onClick={goNextQuestion}>
+                →
+              </button>
             </div>
-            <button className="nav-arrow" onClick={goNextQuestion}>
-              →
-            </button>
           </div>
+          <p>
+            Đã thuộc: {quickProgress}/{questions.length} | Cần đúng liên tiếp: {QUICK_TARGET_STREAK}
+          </p>
+          <p>{quickCurrent.text}</p>
+          <ul className="learn-options">
+            {quickCurrent.options.map((opt) => (
+              <li
+                key={opt.key}
+                className={
+                  quickFeedbackVisible
+                    ? quickFeedback?.answerKey === opt.key
+                      ? 'learn-option correct'
+                      : quickSelected === opt.key
+                        ? 'learn-option wrong'
+                        : 'learn-option'
+                    : quickSelected === opt.key
+                      ? 'learn-option selected'
+                      : 'learn-option'
+                }
+              >
+                <b>{opt.key}.</b> {opt.text}
+              </li>
+            ))}
+          </ul>
+          {quickFeedbackVisible && quickFeedback && (
+            <p className={quickFeedback.correct ? 'feedback-ok' : 'feedback-wrong'}>
+              {quickFeedback.correct
+                ? 'Đúng! Câu này được tăng streak.'
+                : `Sai. Đáp án đúng: ${quickFeedback.answerKey}`}
+            </p>
+          )}
           <div className="actions">
-            <button onClick={() => setQuickDone((prev) => ({ ...prev, [current.id]: false }))}>
-              Chưa nhớ
-            </button>
-            <button onClick={() => setQuickDone((prev) => ({ ...prev, [current.id]: true }))}>
-              Đã nhớ
+            {quickCurrent.options.map((opt) => (
+              <button
+                key={opt.key}
+                onClick={() => {
+                  answerQuick(opt.key)
+                }}
+                disabled={Boolean(quickPending && quickPending.questionId === quickCurrent.id)}
+              >
+                Chọn {opt.key}
+              </button>
+            ))}
+            <button
+              onClick={goNextQuestion}
+              disabled={!(quickPending && quickPending.questionId === quickCurrent.id)}
+            >
+              Câu kế tiếp
             </button>
           </div>
         </section>
       )}
+      {mode === 'quick' && !quickCurrent && (
+        <section className="card">
+          <h2>Ghi nhớ nhanh hoàn tất</h2>
+          <p>Bạn đã hoàn thành toàn bộ 5 phần với tiêu chí đúng liên tiếp.</p>
+        </section>
+      )}
 
-      {mode === 'memory' && current && (
+      {mode === 'memory' && memoryCurrent && (
         <section className="card">
           <h2>
-            Đã thuộc chắc: {memoryDone}/{questions.length}
+            Ghi nhớ lâu - Part {Math.min(memoryPartIndex + 1, LEARNING_PART_COUNT)}/
+            {LEARNING_PART_COUNT}
           </h2>
-          <div className="progress-wrap">
-            <div className="progress-track">
-              <div className="progress-fill" style={{ width: `${memoryProgressPercent}%` }} />
+          <div className="progress-nav-row">
+            <div className="progress-wrap">
+              <div className="progress-track">
+                <div className="progress-fill" style={{ width: `${memoryProgressPercent}%` }} />
+              </div>
+              <span className="progress-label">{Math.round(memoryProgressPercent)}%</span>
             </div>
-            <span className="progress-label">{Math.round(memoryProgressPercent)}%</span>
-          </div>
-          <div className="card-nav-shell">
-            <button className="nav-arrow" onClick={goPrevQuestion}>
-              ←
-            </button>
-            <div className="card-nav-content">
-              <p>{current.text}</p>
-              <ul>
-                {current.options.map((opt) => (
-                  <li key={opt.key}>
-                    <b>{opt.key}.</b> {opt.text}
-                  </li>
-                ))}
-              </ul>
+            <div className="nav-inline">
+              <button className="nav-arrow" onClick={goPrevQuestion}>
+                ←
+              </button>
+              <button className="nav-arrow" onClick={goNextQuestion}>
+                →
+              </button>
             </div>
-            <button className="nav-arrow" onClick={goNextQuestion}>
-              →
-            </button>
           </div>
+          <p>
+            Đã thuộc chắc: {memoryDone}/{questions.length} | Mục tiêu streak: {MEMORY_TARGET_STREAK}
+          </p>
+          <p>{memoryCurrent.text}</p>
+          <ul className="learn-options">
+            {memoryCurrent.options.map((opt) => (
+              <li
+                key={opt.key}
+                className={
+                  memoryFeedbackVisible
+                    ? memoryFeedback?.answerKey === opt.key
+                      ? 'learn-option correct'
+                      : memorySelected === opt.key
+                        ? 'learn-option wrong'
+                        : 'learn-option'
+                    : memorySelected === opt.key
+                      ? 'learn-option selected'
+                      : 'learn-option'
+                }
+              >
+                <b>{opt.key}.</b> {opt.text}
+              </li>
+            ))}
+          </ul>
+          {memoryFeedbackVisible && memoryFeedback && (
+            <p className={memoryFeedback.correct ? 'feedback-ok' : 'feedback-wrong'}>
+              {memoryFeedback.correct
+                ? 'Đúng! Câu sẽ quay lại theo chu kỳ giãn cách.'
+                : `Sai. Đáp án đúng: ${memoryFeedback.answerKey}`}
+            </p>
+          )}
           <div className="actions">
+            {memoryCurrent.options.map((opt) => (
+              <button
+                key={opt.key}
+                onClick={() => {
+                  answerMemory(opt.key)
+                }}
+                disabled={Boolean(memoryPending && memoryPending.questionId === memoryCurrent.id)}
+              >
+                Chọn {opt.key}
+              </button>
+            ))}
             <button
-              onClick={() =>
-                setMemoryPoint((prev) => ({
-                  ...prev,
-                  [current.id]: 0,
-                }))
-              }
+              onClick={goNextQuestion}
+              disabled={!(memoryPending && memoryPending.questionId === memoryCurrent.id)}
             >
-              Quên rồi
-            </button>
-            <button
-              onClick={() =>
-                setMemoryPoint((prev) => ({
-                  ...prev,
-                  [current.id]: Math.min(2, (prev[current.id] ?? 0) + 1),
-                }))
-              }
-            >
-              Nhớ tốt
+              Câu kế tiếp
             </button>
           </div>
+        </section>
+      )}
+      {mode === 'memory' && !memoryCurrent && (
+        <section className="card">
+          <h2>Ghi nhớ lâu hoàn tất</h2>
+          <p>Bạn đã qua toàn bộ phần học theo cơ chế lặp lại giãn cách.</p>
         </section>
       )}
 
@@ -386,11 +726,21 @@ function App() {
           </div>
           {testSet.length > 0 && (
             <>
-              <div className="progress-wrap">
-                <div className="progress-track">
-                  <div className="progress-fill" style={{ width: `${testProgressPercent}%` }} />
+              <div className="progress-nav-row">
+                <div className="progress-wrap">
+                  <div className="progress-track">
+                    <div className="progress-fill" style={{ width: `${testProgressPercent}%` }} />
+                  </div>
+                  <span className="progress-label">{Math.round(testProgressPercent)}%</span>
                 </div>
-                <span className="progress-label">{Math.round(testProgressPercent)}%</span>
+                <div className="nav-inline">
+                  <button className="nav-arrow" onClick={goPrevQuestion}>
+                    ←
+                  </button>
+                  <button className="nav-arrow" onClick={goNextQuestion}>
+                    →
+                  </button>
+                </div>
               </div>
               <div className="test-grid">
                 {testSet.map((q, idx) => {
@@ -414,58 +764,48 @@ function App() {
           )}
           {testCurrent && (
             <article className="test-item" key={testCurrent.id}>
-              <div className="card-nav-shell">
-                <button className="nav-arrow" onClick={goPrevQuestion}>
-                  ←
-                </button>
-                <div className="card-nav-content">
-                  <h3>
-                    Câu {testIndex + 1}. {testCurrent.text}
-                  </h3>
-                  {testCurrent.options.map((opt) => {
-                    const selectedAnswer = testAnswers[testCurrent.id]
-                    const selected = selectedAnswer === opt.key
-                    const showCorrectWhenWrong = Boolean(
-                      testSubmitted &&
-                        selectedAnswer &&
-                        testCurrent.answerKey &&
-                        selectedAnswer !== testCurrent.answerKey &&
-                        testCurrent.answerKey === opt.key,
-                    )
-                    const wrong = Boolean(
-                      testSubmitted &&
-                        selected &&
-                        testCurrent.answerKey &&
-                        testCurrent.answerKey !== opt.key,
-                    )
-                    return (
-                      <label
-                        key={opt.key}
-                        className={`option ${selected ? 'selected' : ''} ${showCorrectWhenWrong ? 'correct-when-wrong' : ''} ${wrong ? 'wrong' : ''}`}
-                      >
-                        <input
-                          type="radio"
-                          name={`q-${testCurrent.id}`}
-                          checked={selected}
-                          disabled={testSubmitted}
-                          onChange={() =>
-                            setTestAnswers((prev) => ({ ...prev, [testCurrent.id]: opt.key }))
-                          }
-                        />
-                        {opt.key}. {opt.text}
-                      </label>
-                    )
-                  })}
-                  {testSubmitted && testCurrent.answerKey && (
-                    <p className="sub">
-                      Đáp án đúng: <b>{testCurrent.answerKey}</b>
-                    </p>
-                  )}
-                </div>
-                <button className="nav-arrow" onClick={goNextQuestion}>
-                  →
-                </button>
-              </div>
+              <h3>
+                Câu {testIndex + 1}. {testCurrent.text}
+              </h3>
+              {testCurrent.options.map((opt) => {
+                const selectedAnswer = testAnswers[testCurrent.id]
+                const selected = selectedAnswer === opt.key
+                const showCorrectWhenWrong = Boolean(
+                  testSubmitted &&
+                    selectedAnswer &&
+                    testCurrent.answerKey &&
+                    selectedAnswer !== testCurrent.answerKey &&
+                    testCurrent.answerKey === opt.key,
+                )
+                const wrong = Boolean(
+                  testSubmitted &&
+                    selected &&
+                    testCurrent.answerKey &&
+                    testCurrent.answerKey !== opt.key,
+                )
+                return (
+                  <label
+                    key={opt.key}
+                    className={`option ${selected ? 'selected' : ''} ${showCorrectWhenWrong ? 'correct-when-wrong' : ''} ${wrong ? 'wrong' : ''}`}
+                  >
+                    <input
+                      type="radio"
+                      name={`q-${testCurrent.id}`}
+                      checked={selected}
+                      disabled={testSubmitted}
+                      onChange={() =>
+                        setTestAnswers((prev) => ({ ...prev, [testCurrent.id]: opt.key }))
+                      }
+                    />
+                    {opt.key}. {opt.text}
+                  </label>
+                )
+              })}
+              {testSubmitted && testCurrent.answerKey && (
+                <p className="sub">
+                  Đáp án đúng: <b>{testCurrent.answerKey}</b>
+                </p>
+              )}
             </article>
           )}
           {testSet.length > 0 && (
