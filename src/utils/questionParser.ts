@@ -8,6 +8,7 @@ const NOISE_LINE = /^[\W_]+$/
 const QUESTION_LINE = /^(\d+)\.\s*(.+)$/
 const OPTION_LINE = /^([A-H])[.)]\s*(.+)$/i
 const ANSWER_LINE = /^(?:ANSWER|ANS)\s*:\s*([A-H])(?:[.)]\s*(.*))?$/i
+const ANSWER_KEY_ONLY_LINE = /^([A-H])$/i
 
 function sanitizeLine(line: string): string {
   return line.replace(/[^\x20-\x7E]/g, ' ').replace(/\s+/g, ' ').trim()
@@ -68,6 +69,7 @@ export function parseQuestions(raw: string): QuestionItem[] {
     const questionMatch = line.match(QUESTION_LINE)
     const optionMatch = line.match(OPTION_LINE)
     const answerMatch = line.match(ANSWER_LINE)
+    const answerKeyOnlyMatch = line.match(ANSWER_KEY_ONLY_LINE)
 
     if (questionMatch) {
       if (questionText || options.length > 0) flush()
@@ -80,6 +82,15 @@ export function parseQuestions(raw: string): QuestionItem[] {
     if (answerMatch) {
       answerKey = answerMatch[1].toUpperCase()
       answerText = answerMatch[2]?.trim() ?? ''
+      readingAnswer = true
+      currentOptionIndex = -1
+      continue
+    }
+
+    if (answerKeyOnlyMatch && options.length >= MIN_OPTIONS_PER_QUESTION) {
+      answerKey = answerKeyOnlyMatch[1].toUpperCase()
+      const matchedOption = options.find((option) => option.key === answerKey)
+      answerText = matchedOption?.text ?? ''
       readingAnswer = true
       currentOptionIndex = -1
       continue

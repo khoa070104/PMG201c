@@ -356,8 +356,15 @@ function App() {
                 Câu {testIndex + 1}. {testCurrent.text}
               </h3>
               {testCurrent.options.map((opt) => {
-                const selected = testAnswers[testCurrent.id] === opt.key
-                const correct = Boolean(testSubmitted && testCurrent.answerKey === opt.key)
+                const selectedAnswer = testAnswers[testCurrent.id]
+                const selected = selectedAnswer === opt.key
+                const showCorrectWhenWrong = Boolean(
+                  testSubmitted &&
+                    selectedAnswer &&
+                    testCurrent.answerKey &&
+                    selectedAnswer !== testCurrent.answerKey &&
+                    testCurrent.answerKey === opt.key,
+                )
                 const wrong = Boolean(
                   testSubmitted &&
                     selected &&
@@ -367,7 +374,7 @@ function App() {
                 return (
                   <label
                     key={opt.key}
-                    className={`option ${selected ? 'selected' : ''} ${correct ? 'correct' : ''} ${wrong ? 'wrong' : ''}`}
+                    className={`option ${selected ? 'selected' : ''} ${showCorrectWhenWrong ? 'correct-when-wrong' : ''} ${wrong ? 'wrong' : ''}`}
                   >
                     <input
                       type="radio"
